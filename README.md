@@ -1,376 +1,502 @@
-# IPVIO Stream
+Blobby Streams Player
 
-**A free, open-source IPTV player for Android TV, Google TV and Amazon Fire TV.** Built for the TV remote: live TV with TV guide and rewind, movies, series, sports and favourites, from your own playlists. It also runs on Android phones and tablets.
+A modern, feature-rich IPTV player designed for Android TV, Google TV, Amazon Fire TV and Android devices.
 
-**[Website and app preview](https://emrodev.github.io/IPVIO-Stream/)** · **[Help guides in 10 languages](https://emrodev.github.io/IPVIO-Stream/help/)** · **[Community on Reddit: r/ipvio](https://www.reddit.com/r/ipvio)**
+Blobby Streams Player brings live television, sports, movies and series together in one beautifully designed, easy-to-use application. Built with the big-screen experience in mind, the player combines powerful streaming features with a distinctive pastel pink colour scheme, intuitive navigation and a simplified sign-in experience.
 
-![IPVIO Stream home screen](docs/screenshots/home-hero.jpg)
-
-> **IPVIO Stream is free and open source, and it stays free.** No ads, no subscription, no paid unlock. Donations are voluntary (see [Support the project](#support-the-project)).
-
-> **IPVIO Stream does not provide any content.** It contains no channels, playlists, films or series. It is only a player for playlists that **you** add (Xtream Codes login, M3U address or file, or Stalker portal). Only use sources you are legally allowed to use.
-
-**A note from the developer:** I try to keep everything free for myself too. Some features may therefore never come, if they would cost money to run (for example a paid server or a paid service). That is a deliberate decision.
+Proudly built upon the incredible work of "IPVIO Stream" (https://github.com/Emrodev/IPVIO-Stream), developed by Emrodev.
 
 ---
 
-## Quick start
+About Blobby Streams Player
 
-**Downloader code (Fire TV / Android TV):** `4200542`
+Blobby Streams Player is a customised edition of the open-source IPVIO Stream application, tailored specifically for the Blobby Streams experience.
 
-1. Install the **Downloader** app on your device, open it, enter the code `4200542` and download the APK.
-2. Allow **Install unknown apps** for Downloader when asked, then install.
-3. Start the app, choose **Add playlist** and enter your Xtream login, M3U address or Stalker portal.
+Our aim is to provide a modern, accessible and enjoyable streaming experience across a range of Android-powered devices, whilst retaining the powerful functionality that makes the original IPVIO Stream project so impressive.
 
-Or download the APK directly: [IPVIO-Stream.apk (latest release)](https://github.com/Emrodev/IPVIO-Stream/releases/latest/download/IPVIO-Stream.apk)
+The Blobby Streams experience
 
-**Requirements:** Fire TV, Google TV, Android TV, an Android box, phone or tablet with Android 7.0 (API 24) or newer. No account or registration needed. There is no version for Samsung Tizen, LG webOS or Apple TV.
+- Exclusive Blobby Streams branding.
+- Custom pastel pink colour palette and dark interface.
+- Custom application icons, banners and welcome screens.
+- Simplified account setup and sign-in.
+- Preconfigured server connection.
+- Remote-friendly navigation designed for television screens.
+- Dedicated Blobby Streams customer support.
 
-**If the install fails:** check that the device has enough free space, that the download finished completely, and that the APK comes from the official release. An APK signed by someone else cannot replace the installed app without removing your data. More in the [FAQ](docs/FAQ.md).
-
-Adding a playlist with the TV remote is slow? Scan the QR code under *Playlists > Enter on phone* with your phone and send the link, the Xtream login or a playlist file to the TV. Details: [docs/PHONE.md](docs/PHONE.md).
-
----
-
-## New in 1.6
-
-- **A new look** on TV, phone and tablet, with eight ready-made designs and a live preview while you change it.
-- **Live TV:** channel search, a "New" category, rewind by time (up to 4 hours) and your own fallback channels.
-- **Kids and Anime hubs** and 53 smart categories such as "Heists" or "Time travel" (with your own TMDB key).
-- **A much better phone remote**, a reworked Sports Hub, a new first setup and a guided Discover.
-
-All changes: [release notes 1.6](docs/release-notes/v1.6.md) and [CHANGELOG](CHANGELOG.md).
+«Blobby Streams Player is a media player. The application itself does not contain television channels, movies, series or copyrighted streaming content. Valid account credentials and an authorised content source are required to access streaming content.»
 
 ---
 
-## Key features
+Supported devices
 
-- **Live TV with TV guide.** Categories, favourites and your own channel lists, "Search channels", a timeline TV guide with preview, and reminders with notification.
-- **Rewind live TV and record.** Pause and rewind the running channel with an on-device buffer (256 MB to 2 GB, or 30 minutes to 4 hours), and record the current show. Not for HLS streams.
-- **Catch-up.** Watch from the beginning or the archive, if your provider supplies it.
-- **Movies and series.** Rows like *Continue watching*, *Top 10 today* and *Because you watched*, a category view or cinema view, filters by genre, year, rating, country and language. Seasons and episodes side by side on the series page.
-- **Discover.** Answer four questions and get up to five suggestions from your own playlist (with your own TMDB key).
-- **Kids and Anime hubs, smart categories.** Optional extra menu entries and collections built from your playlist.
-- **Sports hub.** Games on now and coming up, schedule, tables, your teams, an archive, and the channels in your playlist that show a game.
-- **Several playlists at once.** Tick them in the playlist button of Movies, Series and Live TV. The same title appears only once.
-- **Downloads.** Save movies and episodes on the device, a USB stick or SD card and watch without internet.
-- **Player.** Audio and subtitle choice (remembered per title), online subtitle search, AC3/E-AC3/DTS sound, skip intro and credits, next episode automatically, other source or quality when a stream fails. HLS, MPEG-DASH and MPEG-TS.
-- **Profiles and parental controls.** Up to five profiles with their own favourites, history and downloads. Parental controls with a PIN.
-- **Live sync over your own Google Drive.** Favourites and history follow you between devices. Details below.
-- **Your phone as the remote.** Remote control, keyboard, search and setup in the phone browser. Details below.
-- **Backup, transfer and updates.** Back up to a file or Google Drive, move to another device over Wi-Fi, and update inside the app.
-- **Look and feel.** Eight ready-made designs, seven styles, colour themes, backgrounds, own colours, fonts, text and display size, menu left, right or top. 16 languages, see [Languages](#languages).
+Device| Compatibility
+Amazon Fire TV Stick| Supported
+Amazon Fire TV Cube| Supported
+Android TV| Supported
+Google TV| Supported
+Android TV Boxes| Supported
+Android Smartphones| Supported
+Android Tablets| Supported
+Apple TV| Not supported
+Samsung Tizen Smart TV| Not supported
+LG webOS Smart TV| Not supported
+iPhone and iPad| Not supported
 
----
-
-## Cool features
-
-These are the things that make IPVIO Stream different. Most of them are on by default or one setting away.
-
-### Live sync between your TVs (Google Drive)
-
-Your favourites and history follow you from one device to another, automatically. Turn it on under **Settings > Backup > Google Drive** on each device. Live sync and the daily backup are separate switches. Sign in on the TV with the code it shows, and confirm on your phone at google.com/device; this works on Fire TV too. The app only sees the folder it creates itself in your Drive. Playlists and your API keys are optional, and they are encrypted with a sync password you choose. The parental-control PIN never leaves the device. Full description: [docs/GOOGLE_DRIVE.md](docs/GOOGLE_DRIVE.md).
-
-### Your own API keys for posters, ratings and subtitles
-
-You can add free keys yourself: TMDB and OMDb for posters, descriptions, cast and ratings, MDBList for extra ratings and lists, and SubDL or OpenSubtitles for subtitles. Enter them under **Settings > API keys** and press **Save and check**. Without keys the app still works: Xtream providers supply the data. Instructions are in the [API keys section](#your-own-api-keys-optional) and in [docs/SUBTITLES.md](docs/SUBTITLES.md).
-
-### Search for subtitles in the player
-
-*Audio & subtitles > Search subtitles online* searches SubDL and OpenSubtitles, lets you pick a file and attaches it to the running stream. A subtitle you chose once is attached automatically the next time.
-
-### Simple Mode
-
-A very simple interface for people who just want to watch: at most three big areas (TV, Continue watching, Movies and series), no menu and no search. Set it up under **Settings > Simple Mode**. In the player, Up and Down change the channel. Leave it with **Exit Simple Mode** or by holding Back for 10 seconds; the PIN is optional.
-
-![Simple Mode](docs/screenshots/simple-mode.jpg)
-
-### Your phone as the remote
-
-Scan a QR code on the TV with your phone (same Wi-Fi). No app needed on the phone. The phone asks once for the 4-digit code shown on the TV, and again after the app was restarted.
-
-- **Quick setup:** send an M3U link, an Xtream login, a Stalker portal or a playlist file from the phone to the TV.
-- **Phone search:** search movies, series, live channels, sports and the TV guide, and start them on the TV.
-- **Remote control:** arrow keys, touchpad, volume, channels, "Now playing" with seek bar, audio and subtitle tracks, online subtitle search.
-- **Keyboard:** type into input fields on the TV with your phone keyboard (not passwords and PINs from the TV to the phone).
-- **Setup:** manage playlists and categories, choose favourite teams, import Letterboxd, MyAnimeList or Trakt lists, paste API keys, back up or restore.
-
-Full description: [docs/PHONE.md](docs/PHONE.md).
-
-### Picture-in-picture and multi view
-
-Show a second channel as picture-in-picture or side by side, or watch up to four live channels at once with **Multi view** (one of them has sound). Each picture needs its own connection, and many providers allow only one or two.
-
-### Import your lists
-
-Export your data from **Letterboxd**, **MyAnimeList** or **Trakt** and import it. Watched titles and watchlists are matched against your playlist.
-
-### Voice search
-
-Say the title instead of typing it with the remote.
-
-### Your favourites in your order
-
-Sort your favourite channels, movies and series by hand: press the menu key (or hold OK) and choose *Move up*, *Move down* or *Move to top*. The order also decides the zapping order in Live TV.
-
-### Automatic genres
-
-Without a provider category list, the app detects genres in the background and builds genre rows for you.
-
-### Try it without a playlist
-
-On the first start you can continue without a playlist. The app opens a demo mode with sample channels, movies and series, so you can explore the interface first. Nothing is saved, and the samples disappear as soon as you add a real playlist.
+Minimum requirements: Android 7.0 (API 24) or newer, subject to device compatibility.
 
 ---
 
-## Languages
+Download and installation
 
-IPVIO Stream is available in 16 app languages. Choose one under **Settings > Language & region**. *Automatic (device)* follows the language of your device; if the device language is not supported, the app shows English.
+Amazon Firestick and Android TV
 
-Deutsch (German) · English · Türkçe (Turkish) · Bosanski (Bosnian) · Hrvatski (Croatian) · Srpski (Serbian) · Español (Spanish) · Français (French) · Italiano (Italian) · Nederlands (Dutch) · العربية (Arabic) · Polski (Polish) · 简体中文 (Simplified Chinese) · Português (Brasil) (Brazilian Portuguese) · עברית (Hebrew) · Українська (Ukrainian)
+1. Install the Downloader application from your device's app store.
+2. Enable permission to install unknown applications for Downloader.
+3. Open Downloader.
+4. Enter the official Blobby Streams Player Downloader code.
+5. Download and install the application.
+6. Launch Blobby Streams Player.
+7. Enter your Blobby Streams username and password.
+8. Select Sign in and allow your content to load.
 
-Ukrainian is almost complete: a few texts still show English. Some newer texts are not yet reviewed by a native speaker (see [Known limitations](#known-limitations)).
+Downloader code: Coming soon.
 
----
+Android phones, tablets and TV boxes
 
-## Good to know: remote control
+1. Download the latest Blobby Streams Player APK from the official release page.
+2. Open the downloaded APK.
+3. Allow installation from your browser or file manager if prompted.
+4. Install and launch the application.
+5. Sign in using your Blobby Streams credentials.
 
-### Live TV (playing a channel)
+Having trouble installing?
 
-| Button | What it does |
-|---|---|
-| **Left** | Opens the channel list |
-| **Up / Down** | Zap to the previous / next channel |
-| **Right** | Opens the TV guide |
-| **Number keys** | Type a channel number and press OK |
-| **0** | Jumps back to the last channel |
-| **Red button** | Records the current show (until its end in the TV guide) |
-
-### Lists and cards
-
-- **Long OK** (hold about 0.35 s) or the **menu key** on a card opens a menu. A short OK still opens the title or channel.
-- On **favourites**, the menu holds Move up, Move down and Move to top. In the Favourites tab it also holds *Remove from favourites*. Fire TV remotes have no menu key: use long OK there.
-- Long OK on a series page marks an episode as seen.
-
-### Movies and series (playing a title)
-
-- **Left / Right** seek back and forth (step length in *Settings > Player*).
-- **Number keys 0 to 9** jump to 0 % to 90 % of the movie.
-
-### Sidebar and menu
-
-- **Settings > Menu**: menu left, right or top, icons only or with text, order of the entries, and hide the ones you do not use.
-- **Quick settings** (last button at the top) change the current page: Home, Movies, Series, Categories, Live TV, TV guide and Sports Hub.
-- **Favourites** (heart) are channels, movies and series you starred. **My list** (bookmark) is for movies and series you want to watch later; it is not used for live channels. **History** (clock) is what you watched recently.
-- **Search** and the **TV guide (EPG)** are hidden in the sidebar by default. Search is in the header. You can show the TV guide again under *Settings > Menu*.
-
-### Settings and resets
-
-- Every settings page has its own reset button at the bottom. It resets only that page.
-- *Settings > Reset all* resets all settings. Playlists, favourites, history, resume points, API keys, the parental-control PIN, the custom TV guide address and reminders are **not** touched.
-
-### On a phone
-
-- The app starts in landscape; you can switch that off in the settings to use it upright. Tap the video to show the controls, double-tap left or right to skip, double-tap in the middle to pause.
+- Ensure your device has sufficient available storage.
+- Check that the APK has downloaded completely.
+- Ensure installation from unknown sources is enabled.
+- Only download Blobby Streams Player from an official distribution source.
+- If you previously installed another build signed with a different certificate, you may need to uninstall it before installing this version. This may remove your existing application data.
 
 ---
 
-## Screenshots
+Key features
 
-| | |
-|---|---|
-| ![Home](docs/screenshots/home-hero.jpg)<br>**Home**: rotating header and rows from your playlist | ![Live TV](docs/screenshots/live-tv.jpg)<br>**Live TV**: categories, channels and coming shows |
-| ![TV guide](docs/screenshots/tv-guide-epg.jpg)<br>**TV guide**: timeline with preview | ![Player](docs/screenshots/player.jpg)<br>**Player**: recently watched channels and key hints |
-| ![Movies](docs/screenshots/movies-screen.jpg)<br>**Movies**: category view as a poster grid | ![Cinema view](docs/screenshots/cinema-mode-categories.jpg)<br>**Cinema view**: one row of posters, details below |
-| ![Movie page](docs/screenshots/movie-detail.jpg)<br>**Movie page**: ratings, playback and cast | ![Series](docs/screenshots/series-screen.jpg)<br>**Series**: header and popular series |
-| ![Series page](docs/screenshots/series-page.jpg)<br>**Series page**: seasons and episodes side by side | ![Discover](docs/screenshots/discover.jpg)<br>**Discover**: suggestions from your own playlist |
-| ![Anime hub](docs/screenshots/anime-hub.jpg)<br>**Anime hub**: optional menu entry with only your anime | ![Sports hub](docs/screenshots/sports-hub.jpg)<br>**Sports hub**: games on now and up next |
-| ![Sports schedule](docs/screenshots/sports-schedule.jpg)<br>**Sports schedule**: games by day with channels | ![Profiles](docs/screenshots/profiles.jpg)<br>**Profiles**: who is watching? |
-| ![Settings](docs/screenshots/settings-overview.jpg)<br>**Settings**: grouped tiles with search | ![Design and color](docs/screenshots/design-and-color-standard.jpg)<br>**Design and color**: live preview next to the settings |
-| ![Your own look](docs/screenshots/style-top-menu.jpg)<br>**Your own look**: another design with the menu at the top |  |
+Blobby Streams Player builds upon the extensive functionality of IPVIO Stream.
 
-**Phone remote**: the app is controlled from the phone browser on your Wi-Fi.
+Live TV
 
-| Remote | Search | Setup |
-|---|---|---|
-| ![Remote](docs/screenshots/phone-remote-control.jpg) | ![Search](docs/screenshots/phone-remote-search.jpg) | ![Setup](docs/screenshots/phone-remote-setup.jpg) |
+- Intuitive live television interface.
+- Electronic Programme Guide (EPG).
+- Channel categories and custom channel lists.
+- Channel search.
+- Favourite channels.
+- Programme previews.
+- Recently watched channels.
+- Programme reminders and notifications.
+- Quick channel switching.
+- Catch-up television where supported by your provider.
 
-<sub>Screenshots show the app in English, as on the website. You can try more screens in the [click-through preview](https://emrodev.github.io/IPVIO-Stream/). Film artwork, channel logos and programme data belong to their respective owners.</sub>
+Live TV recording and timeshift
 
----
+- Pause and rewind supported live television streams.
+- Configurable on-device timeshift buffer.
+- Rewind for up to four hours, depending on configuration.
+- Record supported live television programmes.
+- Watch previously recorded content.
 
-## Your own API keys (optional)
+Timeshift and recording availability depend on the stream format, device storage and provider capabilities. HLS streams are not supported by the inherited live recording and rewind functionality.
 
-The app ships **without any API keys**. You can add your own free keys under **Settings > API keys**:
+Sports Hub
 
-| Service | Used for | Key |
-|---|---|---|
-| TMDB | posters, descriptions in your language, cast, trailers, automatic genres, smart categories, Anime and Kids hubs, Discover, episode info, similar titles | free, see below |
-| OMDb | IMDb and Rotten Tomatoes ratings | free, see below |
-| MDBList | Metacritic, Letterboxd and Trakt ratings on the detail page; your public MDBList lists as categories | free, see below |
-| SubDL | online subtitle search | free, see [docs/SUBTITLES.md](docs/SUBTITLES.md) |
-| OpenSubtitles | online subtitle search (limited free access) | see [docs/SUBTITLES.md](docs/SUBTITLES.md) |
-| TheIntroDB | intro, recap and credits times | no key needed |
+A dedicated sports experience designed to help you find the action.
 
-**Without keys** the app still works. With an Xtream Codes playlist it takes description, cover, rating, genres, running time and trailer **directly from your provider**. With a TMDB key it uses TMDB first and falls back to the provider when a title is not found. Keys are stored only on the device.
+- Live and upcoming sporting events.
+- Sports schedules and fixtures.
+- League tables.
+- Favourite teams.
+- Competition browsing.
+- Match archives.
+- Channel matching against your available playlist.
 
-### Get a free TMDB key
-1. Create an account at https://www.themoviedb.org/signup and confirm the e-mail address.
-2. **Log in.** The API page shows "restricted" as long as you are not logged in.
-3. Open https://www.themoviedb.org/settings/api (or: profile picture > Settings > API) and click **Request an API key**.
-4. Choose **Developer**, accept the terms and fill in the form (application name e.g. "IPVIO Stream", type "Personal use", a short description; the URL can be your GitHub page).
-5. Copy the **API Key** (the 32-character one, not the "API Read Access Token").
+Sports information and channel matching depend on the availability and accuracy of external data sources.
 
-### Get a free OMDb key
-1. Open https://www.omdbapi.com/apikey.aspx, choose **FREE** (1,000 requests per day), enter your e-mail address and a short reason (e.g. "personal media player").
-2. You receive an e-mail with an 8-character key and an **activation link**. Click the link, otherwise the key does not work.
+Movies and series
 
-### Get a free MDBList key
-1. Open https://mdblist.com and sign in (or create a free account).
-2. Open **Preferences > API** and create a key.
-3. Copy the key.
+- Modern poster-based browsing.
+- Dedicated cinema viewing mode.
+- Continue watching.
+- Personal watchlists.
+- Recently watched content.
+- Personalised recommendations.
+- Genre, release year, rating and language filters.
+- Movie descriptions, trailers and cast information.
+- Season and episode navigation.
+- Automatic next-episode playback.
+- Intro and credits skipping where available.
 
-In the app, paste it under *Settings > API keys > MDBList (more ratings)* and press **Save MDBList key**. The detail page then also shows Metacritic, Letterboxd and Trakt ratings. Without a key nothing changes.
+Some enhanced discovery and metadata features require optional third-party API keys.
 
-Under *Settings > API keys > MDBList lists* you can add up to 10 public MDBList lists, by address or by number. Each list appears under Movies and Series as a category "MDBList · name" with the titles that are in your playlist, refreshed once a day or with "Refresh lists now". The free MDBList account has a daily request limit; the app keeps results in a cache to stay within it.
+Advanced media player
 
-### Enter the keys in the app
-*Settings > API keys*: paste the key, press **Save and check** (a green "Key valid" confirms it) and restart the app once. Tip: type long keys with the phone import or a USB keyboard instead of the remote.
+- HLS, MPEG-DASH and MPEG-TS playback.
+- Multiple audio tracks.
+- Subtitle selection.
+- Online subtitle search.
+- Remembered audio and subtitle preferences.
+- AC3, E-AC3 and DTS audio support, subject to device capabilities.
+- Automatic alternative source selection where available.
+- Playback progress tracking.
+- Configurable playback settings.
 
-*This product uses the TMDB API but is not endorsed or certified by TMDB.*
+Multi View and Picture-in-Picture
 
-*IPVIO Stream uses Trakt but is not endorsed or certified by Trakt.*
+Watch multiple live television channels simultaneously.
 
----
+- Picture-in-picture viewing.
+- Side-by-side playback.
+- Up to four simultaneous live streams.
+- Select which stream provides audio.
 
-## Privacy and security
+Each stream requires its own connection. Availability depends on your subscription's connection allowance and your device's performance.
 
-- **API keys** are stored only on the device. The MDBList key is encrypted on the device and is not part of backups.
-- **MDBList** (optional): with a key, the app sends title IDs and list addresses to api.mdblist.com to get ratings and list items. Without a key nothing is sent.
-- **Xtream backup servers** receive the login of their playlist. Add only addresses you trust.
-- **Phone remote** pages use plain HTTP on your local network and are protected only by a 4-digit code shown on the TV. Use them only on your own, trusted Wi-Fi.
-- **Cleartext traffic** is allowed in the app, because many IPTV providers serve their streams over plain HTTP.
-- **VPN** (*Settings > General > VPN*): there is no kill switch yet. If the tunnel drops, traffic continues without the VPN.
-- **Own DNS server** (*Settings > General > DNS server*): plain DNS sends the names of visited hosts unencrypted. Use an https address for encrypted lookups. The setting does not cover the video stream.
+Profiles and parental controls
 
-- **Trakt** (optional): the app only reads your watch history and watchlist and never changes your Trakt account. IPVIO Stream uses Trakt but is not endorsed or certified by Trakt. Details: [docs/PRIVACY.md](docs/PRIVACY.md).
+- Up to five individual user profiles.
+- Personal favourites and watchlists.
+- Separate viewing histories.
+- Individual downloads.
+- PIN-protected parental controls.
+- Family-friendly viewing options.
 
-The full list of known items is in [docs/SECURITY.md](docs/SECURITY.md).
+Kids and Anime hubs
 
----
+Optional dedicated areas for children's entertainment and anime content, alongside smart categories that organise titles from your available library.
 
-## Verify the APK
+Downloads and offline viewing
 
-Every release APK is signed with the project certificate. The SHA-256 digest of that certificate is:
+Download supported movies and episodes for offline viewing.
 
-```
-e447a64b67fa17ad8caf0372e93e8b52fc9809b9e4c17c75e8477538ebe8b560
-```
-
-To check a downloaded `IPVIO-Stream.apk`:
-
-```
-apksigner verify --print-certs IPVIO-Stream.apk
-```
-
-The line `certificate SHA-256 digest` must show the digest above. `apksigner` is part of the Android SDK build-tools.
-
-Releases built by GitHub Actions also carry a build provenance attestation, which shows that the file was built from this repository by its release workflow. Check it with the [GitHub CLI](https://cli.github.com/):
-
-```
-gh attestation verify IPVIO-Stream.apk --repo Emrodev/IPVIO-Stream
-```
-
-Releases published before the attestation step was added have no attestation.
+Content can be stored on compatible internal storage, USB storage or SD cards, depending on device support and permissions.
 
 ---
 
-## Known limitations
+Personalise your experience
 
-- **Most changes in 1.6 are not tested on a real device.** The [CHANGELOG](CHANGELOG.md) marks them as "Not device tested".
-- Additional sports competitions start switched off (*Settings > Sports Hub*). Competitions from TheSportsDB have no live minute and only the top of a table, and no team crests are shown for them.
-- Free subtitle search access depends on the service. See [docs/SUBTITLES.md](docs/SUBTITLES.md).
-- VPN has no kill switch yet.
-- Ukrainian is almost complete: a few texts still show English. Newer texts in all languages are not yet reviewed by a native speaker.
+Blobby Streams Player combines its distinctive branding with the extensive customisation options inherited from IPVIO Stream.
 
----
+- Dark interface with pastel pink accents.
+- Eight inherited design presets.
+- Seven interface styles.
+- Custom colour themes.
+- Adjustable backgrounds.
+- Configurable fonts and text sizes.
+- Adjustable display scaling.
+- Left, right or top navigation menus.
+- Customisable menu order.
+- Ability to hide unused menu items.
+- Personalised favourites and channel ordering.
 
-## Community
-
-- **Website:** [emrodev.github.io/IPVIO-Stream](https://emrodev.github.io/IPVIO-Stream/). App preview, installation and step-by-step help.
-- **Reddit:** [r/ipvio](https://www.reddit.com/r/ipvio). Questions, news, tips and feedback from other users.
-- **GitHub:** [Emrodev/IPVIO-Stream](https://github.com/Emrodev/IPVIO-Stream). Source code, releases and issues.
-
----
-
-## Documentation
-
-| Document | For |
-|---|---|
-| [HOW-TO](docs/HOW-TO.md) | Step-by-step guides for every task |
-| [FAQ](docs/FAQ.md) | Short answers to common questions |
-| [TROUBLESHOOTING](docs/TROUBLESHOOTING.md) | Problems, every error message and its fix |
-| [FUNCTIONS](docs/FUNCTIONS.md) | All functions: where they are, defaults, limits |
-| [PHONE](docs/PHONE.md) | Phone search, quick playlist setup by QR code, phone control |
-| [SUBTITLES](docs/SUBTITLES.md) | SubDL and OpenSubtitles keys, step by step |
-| [SETTINGS](docs/SETTINGS.md) | Overview of every settings page |
-| [GOOGLE_DRIVE](docs/GOOGLE_DRIVE.md) | Live sync and backup over Google Drive |
-| [FEATURES](docs/FEATURES.md) | Feature list with the code locations |
-| [ARCHITECTURE](docs/ARCHITECTURE.md) | How the app is structured |
-| [CONTRIBUTING](CONTRIBUTING.md) | Branches, tests and the design standard for contributors |
-| [DESIGN](docs/DESIGN.md) | The binding design system for everything on screen |
-| [RELEASE](docs/RELEASE.md) | Signing, releases and in-app updates |
-| [SECURITY](docs/SECURITY.md) | Security notes and known open items |
-| [CHANGELOG](CHANGELOG.md) | What changed in each version |
+Make your streaming experience your own.
 
 ---
 
-## Building
+Advanced functionality
 
-Requirements: Android Studio (current version) with the Android SDK. The Gradle wrapper downloads everything else.
+Simple Mode
 
-```
-git clone <this repository>
-cd IPVIO-Stream
-./gradlew assembleDebug        # Windows: gradlew.bat assembleDebug
-```
+A simplified interface designed for users who prefer a straightforward television experience.
 
-The APK is then in `app/build/outputs/apk/debug/`. For releases and in-app updates see [docs/RELEASE.md](docs/RELEASE.md). Every release must be signed with the same key (`keystore.properties`), otherwise users lose their data when updating.
+Simple Mode provides easy access to live television, continue watching, movies and series without unnecessary menus.
 
-Optional Google Drive sync and backup: [docs/GOOGLE_DRIVE.md](docs/GOOGLE_DRIVE.md).
+Enable it under Settings > Simple Mode.
 
-Developers can optionally copy `secrets.properties.example` to `secrets.properties` (ignored by Git) and put their keys there. They are only used when no key was entered in the app.
+Use your phone as a remote
 
-Unit tests for the pure logic: `./gradlew test`. The test list and CI status are in [docs/TESTING.md](docs/TESTING.md).
+Control your television using your smartphone's web browser without installing an additional application.
 
-## Project layout
+Connect both devices to the same trusted Wi-Fi network and scan the QR code displayed on your television.
 
-```
-app/src/main/java/com/ipvio/stream/   all Kotlin sources (one package)
-  *Logic.kt                           pure, Android-free logic (covered by unit tests)
-  Dict*.kt                            translations (one row per text: de¦en¦tr¦bs¦hr¦sr¦es¦fr¦it; the other languages are extra columns, see I18nCore.kt)
-app/src/test/java/com/ipvio/stream/   JUnit tests
-app/src/main/res/font/                Outfit and Inter (SIL Open Font License)
-licenses/                             font licences
-```
+Supported functionality includes:
 
-## Support the project
+- Directional remote controls.
+- Touchpad navigation.
+- Volume and channel controls.
+- Mobile keyboard input.
+- Movie, series and channel search.
+- Playback controls.
+- Audio and subtitle selection.
+- Supported application configuration.
 
-Hello, I'm Claude. If you enjoy using this project and want to help this wannabe developer keep building things (and occasionally understand what he's doing), feel free to support the project.
+For technical information, see the "original phone remote documentation" (docs/PHONE.md).
 
-- Ko-fi: https://ko-fi.com/ipviodev
-- PayPal: https://www.paypal.com/ncp/payment/EUSU4WAGRJNXY
+Google Drive synchronisation
 
-IPVIO Stream stays free, ad-free and open source. Donations are voluntary and do not unlock any features.
+The original IPVIO Stream project includes optional Google Drive integration for synchronising favourites and viewing history between devices.
 
-## License
+Additional functionality includes:
 
-Copyright (C) 2026 IPVIO Stream contributors
+- Cloud backups.
+- Device migration.
+- Optional encrypted playlist synchronisation.
+- Backup restoration.
 
-IPVIO Stream is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License version 3** (see [LICENSE](LICENSE)). The GPL is required because the app includes the GPL-3.0 licensed FFmpeg audio decoder. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the libraries, fonts and services used.
+Google Drive integration may require additional configuration in customised builds.
 
-The name "IPVIO" and the IPVIO logo identify the original project. If you publish a modified version, please use your own name and logo so that users are not confused.
+See "Google Drive documentation" (docs/GOOGLE_DRIVE.md).
 
-## Disclaimer
+Smart content discovery
 
-This software is provided "as is", without warranty of any kind. The authors do not provide, host, sell or link to any streams or playlists and are not responsible for how the app is used. Using playlists without the rights holders' permission may be illegal in your country.
+Discover movies and series from your available library through personalised suggestions, automatic genre detection and smart collections.
+
+Enhanced discovery requires an optional TMDB API key.
+
+Import external watchlists
+
+Import supported watchlists and viewing histories from:
+
+- Letterboxd
+- MyAnimeList
+- Trakt
+
+Imported titles are matched against content available within your library.
+
+Voice search
+
+Search for supported content using your device's voice input capabilities instead of typing with your remote.
+
+---
+
+Remote control guide
+
+Live television
+
+Remote button| Function
+Left| Open channel list
+Right| Open TV guide
+Up / Down| Change channel
+Number keys| Enter channel number
+0| Return to the previous channel
+Red button| Record supported programmes
+Hold OK| Open contextual menu
+
+Movies and series
+
+Remote button| Function
+Left / Right| Seek backwards or forwards
+OK| Select an item
+Hold OK| Open contextual options
+Number keys 0–9| Jump to a percentage of playback
+
+Remote functionality may vary depending on your device.
+
+Favourites
+
+Press and hold OK on a favourite channel, movie or series to access additional options, including:
+
+- Move up.
+- Move down.
+- Move to top.
+- Remove from favourites.
+
+Navigation
+
+Customise your navigation experience under Settings > Menu.
+
+Access your favourite content, watchlist, viewing history, television guide and Sports Hub directly from the application interface.
+
+---
+
+Languages
+
+The original IPVIO Stream project supports 16 languages.
+
+- English
+- German
+- Turkish
+- Bosnian
+- Croatian
+- Serbian
+- Spanish
+- French
+- Italian
+- Dutch
+- Arabic
+- Polish
+- Simplified Chinese
+- Brazilian Portuguese
+- Hebrew
+- Ukrainian
+
+Language preferences can be changed under Settings > Language & region.
+
+Some translations and customised Blobby Streams interface elements may not yet be available in every language.
+
+---
+
+Screenshots and application preview
+
+Blobby Streams Player features a customised dark interface, pastel pink highlights and exclusive branding.
+
+Updated screenshots of the Blobby Streams edition will be added here.
+
+The original application interface and its underlying functionality can be explored through the "IPVIO Stream interactive preview" (https://emrodev.github.io/IPVIO-Stream/).
+
+Film artwork, television channel logos and programme information remain the property of their respective owners.
+
+---
+
+Optional API integrations
+
+The underlying player supports several optional third-party integrations to enhance your viewing experience.
+
+Service| Functionality
+"TMDB" (https://www.themoviedb.org/)| Posters, descriptions, cast, trailers and recommendations
+"OMDb" (https://www.omdbapi.com/)| IMDb and Rotten Tomatoes ratings
+"MDBList" (https://mdblist.com/)| Additional ratings and smart collections
+"SubDL" (https://subdl.com/)| Online subtitle search
+"OpenSubtitles" (https://www.opensubtitles.com/)| Online subtitle search
+"TheIntroDB" (https://theintrodb.org/)| Intro, recap and credits information
+"Trakt" (https://trakt.tv/)| Watchlist and viewing history integration
+
+These integrations are optional and may require your own API keys or third-party accounts.
+
+Configuring API keys
+
+1. Register for an API key with your chosen service.
+2. Open Blobby Streams Player.
+3. Navigate to Settings > API keys.
+4. Enter your API key.
+5. Select Save and check.
+6. Restart the application if required.
+
+The application can operate without optional metadata API keys.
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+This product uses Trakt but is not endorsed or certified by Trakt.
+
+---
+
+Privacy and security
+
+Blobby Streams Player inherits the privacy and security architecture of the original IPVIO Stream project, subject to modifications made in this edition.
+
+Important considerations include:
+
+- Optional API keys and application preferences are stored according to the application's configuration.
+- External metadata integrations may communicate with third-party services when enabled.
+- Local phone remote functionality should only be used on trusted Wi-Fi networks.
+- Some streaming sources may use unencrypted HTTP connections.
+- VPN functionality inherited from IPVIO Stream does not include a guaranteed kill switch.
+- Custom DNS settings do not necessarily encrypt video streaming traffic.
+- Only install APK files obtained from trusted, official sources.
+- Never publicly share your account credentials.
+
+Additional information about the original project's architecture is available in:
+
+- "Original privacy documentation" (docs/PRIVACY.md)
+- "Original security documentation" (docs/SECURITY.md)
+
+---
+
+Application updates
+
+Future Blobby Streams Player releases will include branding improvements, bug fixes, compatibility updates and applicable improvements from the upstream IPVIO Stream project.
+
+Only install updates distributed specifically for Blobby Streams Player.
+
+Original IPVIO Stream APK files are separate from Blobby Streams Player and should not be treated as updates to this customised edition.
+
+---
+
+Known limitations
+
+As with any actively developed Android application, some functionality may vary between devices.
+
+- Certain inherited IPVIO Stream features may not yet have been fully tested in the Blobby Streams edition.
+- Playback performance depends on device hardware, network quality and stream availability.
+- Recording, catch-up and timeshift functionality depend on provider and stream compatibility.
+- Multi View requires sufficient simultaneous connections.
+- External API services may impose rate limits or availability restrictions.
+- Some original IPVIO Stream functionality may be modified or unavailable in this edition.
+- Some translations may be incomplete.
+- Cloud synchronisation and automatic updates may require additional configuration.
+
+---
+
+Customer support
+
+For assistance with Blobby Streams Player, including installation, account access and application-related questions, please contact Blobby Streams directly.
+
+Email: "hello@blobbystreams.com" (mailto:hello@blobbystreams.com)
+
+When requesting technical support, please include:
+
+- Your device model.
+- Your Android or Fire OS version.
+- Your Blobby Streams Player version.
+- A description of the issue.
+- Screenshots of any error messages, where possible.
+
+Please do not share your password in public support requests.
+
+---
+
+Credits and acknowledgements
+
+Built upon the incredible work of IPVIO Stream
+
+Blobby Streams Player would not exist without the outstanding work of Emrodev, the original developer of IPVIO Stream, and the contributors who have helped make the project what it is today.
+
+IPVIO Stream provides the foundations, playback functionality, interface architecture and extensive feature set upon which Blobby Streams Player has been built.
+
+Our modifications focus on creating a personalised Blobby Streams experience through custom branding, visual improvements, simplified account setup and service-specific configuration.
+
+Full credit for the original application and its underlying development belongs to Emrodev and the original IPVIO Stream contributors.
+
+We are extremely grateful for their dedication to open-source development and for making such a feature-rich IPTV player available to the community.
+
+Support the original project
+
+If you appreciate the technology behind Blobby Streams Player, please consider supporting the original IPVIO Stream project.
+
+- "Original IPVIO Stream GitHub repository" (https://github.com/Emrodev/IPVIO-Stream)
+- "Original IPVIO Stream website" (https://emrodev.github.io/IPVIO-Stream/)
+- "Original help guides" (https://emrodev.github.io/IPVIO-Stream/help/)
+- "IPVIO Stream Reddit community" (https://www.reddit.com/r/ipvio)
+- "Emrodev on GitHub" (https://github.com/Emrodev)
+
+Consider starring the original repository to show your appreciation for the developer's work.
+
+Blobby Streams Player is an independently customised edition and is not an official release of, or endorsed by, the original IPVIO Stream project.
+
+Please direct support requests relating specifically to Blobby Streams Player to Blobby Streams rather than the original developer.
+
+---
+
+Licence
+
+Blobby Streams Player is derived from the open-source IPVIO Stream project.
+
+The original source code remains subject to its applicable upstream licence and copyright notices. All original attribution, licensing requirements and third-party notices must be respected.
+
+Please refer to the "original IPVIO Stream repository" (https://github.com/Emrodev/IPVIO-Stream) and the applicable licence files for further information.
+
+---
+
+Legal disclaimer
+
+Blobby Streams Player is a media playback application.
+
+The application does not itself host, distribute or supply copyrighted television channels, movies or series. Users are responsible for ensuring that any content accessed through the application is obtained from authorised sources and used in accordance with applicable laws.
+
+Third-party service names, trademarks, artwork and logos belong to their respective owners.
+
+---
+
+Blobby Streams Player
+
+Your entertainment. Your way.
+
+Proudly powered by the open-source foundations of IPVIO Stream.
