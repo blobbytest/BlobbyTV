@@ -10,7 +10,7 @@ A large playlist (Xtream or M3U, hundreds of thousands of titles) loads complete
 
 ## Question of the maintainer
 
-VesperTV loads the whole playlist on a very weak device; IPVIO Stream does not. Why, and what should be taken over?
+VesperTV loads the whole playlist on a very weak device; Blobby Streams  does not. Why, and what should be taken over?
 
 ## What was compared
 

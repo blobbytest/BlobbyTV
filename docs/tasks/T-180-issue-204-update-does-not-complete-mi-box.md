@@ -6,7 +6,7 @@ Status: **PLAN A IMPLEMENTED (10 Dec 2026), not compiled, not device tested.** C
 Find why the in-app update downloads the APK, shows an Android screen, and never installs on a Mi Box, and make the failure visible or fixable.
 
 ## Issue as reported (2 Dec 2026, no app version given)
-Mi Box. The update downloads, the Android permission/installer screen appears, "Install unknown apps" is already on for IPVIO Stream. Back cancels the update and returns to the screen it was started from.
+Mi Box. The update downloads, the Android permission/installer screen appears, "Install unknown apps" is already on for Blobby Streams . Back cancels the update and returns to the screen it was started from.
 
 ## Findings (read from code, nothing run on a device)
 
@@ -35,8 +35,8 @@ Mi Box. The update downloads, the Android permission/installer screen appears, "
 ## Data needed from the reporter
 1. App version (Settings > About) and where they got the APK (GitHub release, Downloader, other).
 2. Mi Box model and Android version (Settings > Device Preferences > About).
-3. What exactly the screen shows: a list "Install unknown apps" with IPVIO Stream and a switch, or a screen with "Install" / "Cancel" and an app name. A photo would settle it.
-4. Is the switch on for IPVIO Stream itself (not Downloader or a file manager)?
+3. What exactly the screen shows: a list "Install unknown apps" with Blobby Streams  and a switch, or a screen with "Install" / "Cancel" and an app name. A photo would settle it.
+4. Is the switch on for Blobby Streams  itself (not Downloader or a file manager)?
 5. Does pressing "Install" on that screen show an error text (e.g. "App not installed")?
 6. Does installing the APK by hand (Downloader code from `docs/FAQ.md`) work?
 
@@ -60,7 +60,7 @@ When code changes: `CHANGELOG.md`, `docs/BEHAVIOUR-REGISTER.md`, `docs/TESTING.m
 None. Gradle, JUnit and device not run (no Android SDK here). `behaviour-check.sh` not needed: no code changed.
 
 ## Test steps once code exists (Android TV box, A and B)
-1. Fresh install of the previous release, "Install unknown apps" off for IPVIO Stream. Start the update: the settings page opens and a clear on-screen text names the setting. Switch it on, press Back, start again: installer opens and installs.
+1. Fresh install of the previous release, "Install unknown apps" off for Blobby Streams . Start the update: the settings page opens and a clear on-screen text names the setting. Switch it on, press Back, start again: installer opens and installs.
 2. Switch it on first: installer opens at once; "Install" completes; app restarts on the new version with playlists intact.
 3. Press Back on the installer: the app shows that the install was cancelled (B) or at least the status text is not "installed".
 4. Repeat on a Mi Box and a Fire TV.

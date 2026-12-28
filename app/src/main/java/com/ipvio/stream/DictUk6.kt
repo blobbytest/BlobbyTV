@@ -151,7 +151,7 @@ Heute keine Spiele deiner Favoriten.¦Сьогодні немає ігор тв�
 Noch keine Teams gemerkt. Im Team Center gibt es „Team merken“.¦Команд ще не запам’ятано. У Team Center є «Запам’ятати команду».
 Design und Farbe¦Оформлення та колір
 Berechtigung erteilt. Der Autostart ist bereit.¦Дозвіл надано. Автозапуск готовий.
-Berechtigung fehlt noch. Bitte „Einstellung öffnen“ wählen und IPVIO Stream erlauben.¦Дозвіл ще не надано. Обери «Відкрити налаштування» і дозволь IPVIO Stream.
+Berechtigung fehlt noch. Bitte „Einstellung öffnen“ wählen und Blobby Streams  erlauben.¦Дозвіл ще не надано. Обери «Відкрити налаштування» і дозволь Blobby Streams .
 Hauptliste¦Основний список
 zusätzlich angezeigt¦показується додатково
 Nicht mehr zusätzlich anzeigen¦Більше не показувати додатково
@@ -393,7 +393,7 @@ Die Playlist kam nur unvollständig an. Bitte später erneut versuchen.¦Пле�
 Aktualisierung fehlgeschlagen: {0}¦Оновлення не вдалося: {0}
 Playlist komplett neu laden¦Повністю перезавантажити плейлист
 Senderzeilen¦Рядки каналів
-Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Синхронізує улюблене, історію й налаштування між твоїми пристроями. Застосунок створює в твоєму Google Drive папку «IPVIO Stream Sync» і бачить лише її, більше нічого.
+Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Синхронізує улюблене, історію й налаштування між твоїми пристроями. Застосунок створює в твоєму Google Drive папку «Blobby Streams  Sync» і бачить лише її, більше нічого.
 Playlists und API-Schlüssel mitsichern¦Зберігати також плейлисти й API-ключі
 Verschlüsselt mit deinem Sync-Passwort. Ohne das Passwort kann niemand sie lesen, auch Google nicht.¦Зашифровано твоїм паролем синхронізації. Без пароля їх ніхто не прочитає, навіть Google.
 Sync-Passwort (mindestens 8 Zeichen)¦Пароль синхронізації (щонайменше 8 символів)

@@ -4,7 +4,7 @@ Open `cmd`, start `claude`, and paste everything inside the box. Then give the p
 Background: [T-627](../../tasks/T-627-speed-compare-on-stick.md). Script: `tools/device-test/speed_compare.py`.
 
 ```text
-I am the maintainer of IPVIO Stream. The Fire TV stick at 10.0.0.150 is mine, ADB debugging is on, and the IPTV
+I am the maintainer of Blobby Streams . The Fire TV stick at 10.0.0.150 is mine, ADB debugging is on, and the IPTV
 provider account whose login I give you next is mine too. I am asking you to run a speed test on my stick.
 Please talk to me in German.
 

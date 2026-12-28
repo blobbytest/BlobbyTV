@@ -19,7 +19,7 @@ Damit es schneller geht, kann eine zweite Person diese vier Aufgaben aus `FEEDBA
 3. Nach dem Schlussbericht die nächste Session öffnen. Nach jeder fertigen Aufgabe dem Maintainer Bescheid geben.
 
 ```text
-Du arbeitest allein an Aufgabe F13 aus docs/redesign/FEEDBACK-1.md (IPVIO Stream). Die Punkte sind vom Maintainer bestellt und freigegeben. Die Session muss ohne Rückfragen fertig werden.
+Du arbeitest allein an Aufgabe F13 aus docs/redesign/FEEDBACK-1.md (Blobby Streams ). Die Punkte sind vom Maintainer bestellt und freigegeben. Die Session muss ohne Rückfragen fertig werden.
 Hole origin/redesign und origin/dev. Gibt es origin/redesign-b, dann checke ihn aus und merge origin/redesign hinein, sonst lege redesign-b von origin/redesign an.
 Lies CLAUDE.md, docs/redesign/PARALLEL.md (gilt zuerst, auch für Branch und Nummern) und docs/redesign/FEEDBACK-1.md ganz. Halte dich an "Ablauf je Aufgabe", aber pushe nur nach redesign-b und schreibe den Schlussbericht hier in den Chat und kurz in die Aufgabendatei statt ihn zu senden.
 Beachte die Hinweise zu dieser Aufgabe in docs/redesign/PARALLEL.md. Kein PR, kein Merge nach redesign, dev oder main, kein Force-Push, keine weitere Session.

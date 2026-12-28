@@ -107,7 +107,7 @@ class PhoneHandover(
             val c = code.filter { it.isDigit() }
             val t = ticket.filter { it.isLetterOrDigit() }
             val polls = TTL_MS / 2000 + 30
-            return """<!doctype html><html lang="$langCode"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IPVIO Stream</title></head>
+            return """<!doctype html><html lang="$langCode"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blobby Streams </title></head>
 <body style="font-family:system-ui,sans-serif;background:#0B0F19;color:#fff;padding:24px;max-width:560px">
 <div id="w" role="status"><h2>$loading</h2><p style="color:#9aa4b8">$hint</p></div><h2 id="d" hidden>$done</h2>
 <script>(function(){var n=0,miss=0;

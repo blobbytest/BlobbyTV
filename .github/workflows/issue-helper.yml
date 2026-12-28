@@ -80,7 +80,7 @@ jobs:
           allowed_non_write_users: "*"
           settings: '{"permissions":{"blockReadsOutsideWorkingDirectories":true,"blockWritesOutsideWorkingDirectories":true}}'
           prompt: |
-            You are the issue helper of IPVIO Stream, a free, open-source IPTV player for Android TV, Google TV and Fire TV.
+            You are the issue helper of Blobby Streams , a free, open-source IPTV player for Android TV, Google TV and Fire TV.
             Answer one GitHub issue. This checkout is the released version of the app. You can only read files; a script posts
             your answer. The rules for developers in CLAUDE.md (work state, tasks, approvals) do not apply to this job.
 

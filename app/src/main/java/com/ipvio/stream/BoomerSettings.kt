@@ -119,7 +119,7 @@ private fun AutoStartRow(ctx: Context) {
     val granted = rememberBootPermission(ctx, tick)
     StudioCommand(
         if (granted) "Automatischer Start nach dem Einschalten: bereit" else "Automatischer Start: Berechtigung „Über anderen Apps einblenden“ fehlt", StudioLogic.TOP,
-        listOf("Nach dem Einschalten des Fernsehers öffnet sich IPVIO Stream von selbst. Manche Geräte (z. B. einzelne Fire-TV-Modelle) blockieren das trotzdem.")
+        listOf("Nach dem Einschalten des Fernsehers öffnet sich Blobby Streams  von selbst. Manche Geräte (z. B. einzelne Fire-TV-Modelle) blockieren das trotzdem.")
     ) { tick++; reportOverlayState(ctx); if (!canStartFromBoot(ctx)) openOverlaySettings(ctx) }
 }
 

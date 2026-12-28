@@ -418,7 +418,7 @@ Open the game and choose **Assign channel**. ESPN has no streams: the app compar
 
 | Message | What to do |
 |---|---|
-| **Allow the app “Install apps” once, then try again.** | Allow it for IPVIO Stream in the TV settings |
+| **Allow the app “Install apps” once, then try again.** | Allow it for Blobby Streams  in the TV settings |
 | **Download incomplete. Try again.** / **Update file incomplete** | Check free storage and try again |
 | **Checksum mismatch. The file is damaged or has been changed. Try again.** | Try again. If it repeats, install with the Downloader code **4200542** |
 | **The signature does not match the installed app.** | Your version is from another source. Back up **with** playlists, uninstall, install the official version, restore |

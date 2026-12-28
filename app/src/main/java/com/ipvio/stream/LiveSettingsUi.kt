@@ -88,7 +88,7 @@ internal fun LiveBufferSection(ctx: Context) {
         var recAuto by remember(SettingsReset.count) { mutableStateOf(DriveSync.autoRecordings(ctx)) }
         ToggleRow(
             "Aufnahmen in Google Drive kopieren",
-            "Jede fertige Aufnahme wird zusätzlich in deinen Google-Drive-Ordner „IPVIO Stream Sync“ hochgeladen, nur im WLAN oder LAN. Die Aufnahme bleibt auf dem Gerät; sie wird nie automatisch gelöscht. Aufnahmen sind groß und brauchen Platz in deinem Drive.",
+            "Jede fertige Aufnahme wird zusätzlich in deinen Google-Drive-Ordner „Blobby Streams  Sync“ hochgeladen, nur im WLAN oder LAN. Die Aufnahme bleibt auf dem Gerät; sie wird nie automatisch gelöscht. Aufnahmen sind groß und brauchen Platz in deinem Drive.",
             recAuto
         ) { recAuto = it; DriveSync.setAutoRecordings(ctx, it) }
         if (DriveRecUpload.lastError.isNotEmpty()) Text(raw = true, text = Lang.tr("Letzter Fehler") + ": " + DriveRecUpload.lastError, color = Muted, fontSize = 15.sp)

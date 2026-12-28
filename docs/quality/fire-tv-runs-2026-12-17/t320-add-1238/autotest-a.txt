@@ -1,4 +1,4 @@
-IPVIO Stream automatic device test, phase a
+Blobby Streams  automatic device test, phase a
 RESULT: FAIL (1 of 6 checks failed)
   FAIL  add: load finished — 303 s, 295903 titles shown
   ok    add: database mode used

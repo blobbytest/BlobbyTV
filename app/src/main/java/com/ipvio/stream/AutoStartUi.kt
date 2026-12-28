@@ -124,7 +124,7 @@ internal fun AutoStartGuideCard(ctx: Context, onClose: () -> Unit) {
     WindowCard(720.dp, scroll = true, gap = 10.dp) {
         WindowTitle("Berechtigung selbst erteilen")
         WindowText("Öffnet sich die Seite dafür nicht von selbst, erlaubst du den Autostart so:")
-        WindowText("1. Öffne die Einstellungen des Geräts.\n2. Apps > Besonderer App-Zugriff > Über anderen Apps einblenden\n3. IPVIO Stream erlauben.")
+        WindowText("1. Öffne die Einstellungen des Geräts.\n2. Apps > Besonderer App-Zugriff > Über anderen Apps einblenden\n3. Blobby Streams  erlauben.")
         WindowText("Gibt es den Punkt nicht (oft bei Fire TV und TV-Boxen), geht es von einem Computer aus mit diesem adb-Befehl:")
         WindowText(AutoStartLogic.adbCommand(ctx.packageName), raw = true)
         WindowText("Sobald du zurück bist, prüft die App die Berechtigung selbst.")
@@ -140,6 +140,6 @@ internal fun AutoStartGuideCard(ctx: Context, onClose: () -> Unit) {
 /** Shows the result of the permission check so the "Prüfen" button gives visible feedback. */
 internal fun reportOverlayState(ctx: Context) {
     val msg = if (canStartFromBoot(ctx)) "Berechtigung erteilt. Der Autostart ist bereit."
-    else "Berechtigung fehlt noch. Bitte „Einstellung öffnen“ wählen und IPVIO Stream erlauben."
+    else "Berechtigung fehlt noch. Bitte „Einstellung öffnen“ wählen und Blobby Streams  erlauben."
     AppToast.show(ctx, Lang.tr(msg), true)
 }

@@ -45,7 +45,7 @@ Stand 23.12.2026. Grundlage: Test des Nutzers mit einem eigenen Bau aus `dev` au
 
 ## H3 Einstellungen
 - [x] Eigener Punkt "Downloads" (bisher in Speicher versteckt).
-- [x] Eigener Punkt "Updates" (bisher in Über IPVIO Stream versteckt).
+- [x] Eigener Punkt "Updates" (bisher in Über Blobby Streams  versteckt).
 - [x] API-Schlüssel: je Feld ein rotes X zum Löschen, mit Bestätigung.
 
 (H3: gebaut und im Bild geprüft, T-492. Nicht am Gerät.)

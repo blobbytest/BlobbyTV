@@ -223,7 +223,7 @@ Count: 614 unique texts (455 short labels, 159 long descriptions)
 - Gilt für alle Listen (Filme, Serien, Kategorien, Suche). „Jahr: neueste zuerst“ zeigt neue Titel oben; Titel ohne Jahr stehen am Ende. „Wie bisher“ lässt jede Liste ihre eigene Sortierung behalten.
 - Gilt für alle Playlists ohne eigenen Plan. Einen eigenen Plan stellst du bei „Bearbeiten“ einer Playlist ein.
 - Gilt nur für diesen Titel. Später = der Text erscheint später.
-- Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.
+- Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.
 - Golf
 - Google Drive
 - Google Drive meldet einen Fehler ({#0}).
@@ -248,9 +248,9 @@ Count: 614 unique texts (455 short labels, 159 long descriptions)
 - Horror
 - IP-Adresse oder https://…/dns-query (bis zu 3, mit Leerzeichen getrennt)
 - IPVIO Navy
-- IPVIO Stream is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.
-- IPVIO Stream · Version
-- Im Boomer Mode öffnet sich IPVIO Stream von selbst, sobald der Fernseher oder die Box eingeschaltet wird. Manche Geräte (z. B. einzelne Fire-TV-Modelle) blockieren das trotzdem.
+- Blobby Streams  is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.
+- Blobby Streams  · Version
+- Im Boomer Mode öffnet sich Blobby Streams  von selbst, sobald der Fernseher oder die Box eingeschaltet wird. Manche Geräte (z. B. einzelne Fire-TV-Modelle) blockieren das trotzdem.
 - Im YouTube öffnen
 - Immer oben
 - Import & Trakt

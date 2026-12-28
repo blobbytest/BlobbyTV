@@ -1,4 +1,4 @@
-IPVIO Stream automatic device test, phase a
+Blobby Streams  automatic device test, phase a
 RESULT: PASS (6 checks)
   ok    add: load finished — 259 s, 295903 titles shown
   ok    add: database mode used

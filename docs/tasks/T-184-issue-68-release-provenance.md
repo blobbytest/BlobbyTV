@@ -1,16 +1,16 @@
 # T-184 – Release provenance, certificate digest in the README, pinned build.yml (issue #68)
 
 ## Goal
-Users can check that a downloaded `IPVIO-Stream.apk` was built by this repository's release workflow and is signed with the project certificate. `build.yml` no longer uses floating action tags.
+Users can check that a downloaded `BlobbyTV.apk` was built by this repository's release workflow and is signed with the project certificate. `build.yml` no longer uses floating action tags.
 
 Approved by the maintainer (CLAUDE.md section 6: CI changes). Earlier proposal: `docs/tasks/T-027-issue-batch.md`, section "#68".
 
 ## Changes
 1. `.github/workflows/release.yml`
-   - New step "Attest build provenance" after "Create IPVIO-Stream.apk and update.json": `actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2`, `subject-path: IPVIO-Stream.apk`.
+   - New step "Attest build provenance" after "Create BlobbyTV.apk and update.json": `actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2`, `subject-path: BlobbyTV.apk`.
    - The `release` job gets `id-token: write` and `attestations: write` next to `contents: write`. The top-level `permissions: contents: read` is unchanged.
    - Signing, certificate guard and publish steps are untouched.
-2. `README.md`: new section "Verify the APK" with the certificate digest `e447a64b67fa17ad8caf0372e93e8b52fc9809b9e4c17c75e8477538ebe8b560` (equal to `EXPECTED` in `release.yml`) and the commands `apksigner verify --print-certs IPVIO-Stream.apk` and `gh attestation verify IPVIO-Stream.apk --repo Emrodev/IPVIO-Stream`. The rest of the README is unchanged.
+2. `README.md`: new section "Verify the APK" with the certificate digest `e447a64b67fa17ad8caf0372e93e8b52fc9809b9e4c17c75e8477538ebe8b560` (equal to `EXPECTED` in `release.yml`) and the commands `apksigner verify --print-certs BlobbyTV.apk` and `gh attestation verify BlobbyTV.apk --repo Emrodev/IPVIO-Stream`. The rest of the README is unchanged.
 3. `.github/workflows/build.yml`: five floating references replaced by the SHAs `release.yml` already uses (same tags): `actions/checkout` v7.0.1, `actions/setup-java` v6.2.0, `gradle/actions/setup-gradle` v6.4.1, `actions/upload-artifact` v7.0.2 (twice). Steps and triggers unchanged.
 4. `docs/RELEASE.md` (section "Build provenance"), `CHANGELOG.md`.
 
@@ -26,7 +26,7 @@ Approved by the maintainer (CLAUDE.md section 6: CI changes). Earlier proposal: 
 The four `release.yml` SHAs were not looked up again; their tag comments are those of the file.
 
 ## Acceptance criteria
-1. After the next release from `main`, `gh attestation verify IPVIO-Stream.apk --repo Emrodev/IPVIO-Stream` succeeds on the downloaded release APK.
+1. After the next release from `main`, `gh attestation verify BlobbyTV.apk --repo Emrodev/IPVIO-Stream` succeeds on the downloaded release APK.
 2. `apksigner verify --print-certs` on that APK prints the digest in the README.
 3. `build.yml` still runs on push and pull request and builds both APKs.
 

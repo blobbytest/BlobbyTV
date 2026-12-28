@@ -71,11 +71,11 @@ internal val CATS = listOf(
     Cat(AIcon.Live, "Einfacher Modus", "Ganz einfach: große Kacheln zum Auswählen"),
     Cat(AIcon.Sliders, "Startseite anpassen", "Reihen, Karten und Banner"),
     Cat(AIcon.Live, "Sports Hub", "Sportarten, Wettbewerbe, Hinweise, Bereiche"),
-    Cat(AIcon.Info, "Über IPVIO Stream", "Version und Quellen"),
+    Cat(AIcon.Info, "Über Blobby Streams ", "Version und Quellen"),
     // Resets every settings tab at once (each tab 0..8 has its own reset for just that tab)
     Cat(AIcon.Warning, "Alles zurücksetzen", "Alle Einstellungen auf Standard"),
     // Donate is the last tile of the overview (bottom right); pages added later get indices after it
-    Cat(AIcon.HeartFilled, "Spende", "Unterstütze IPVIO Stream"),
+    Cat(AIcon.HeartFilled, "Spende", "Unterstütze Blobby Streams "),
     // T-275d: IPVIO Discover (DiscoverSettingsPage.kt); "Discover" is a name and is not translated
     Cat(AIcon.Sparkle, "Discover", DiscoverSettingsLogic.TILE_SUB),
     // T-376: Backup has its own tile in System (before: third tab of Memory)
@@ -795,7 +795,7 @@ private fun GeneralPage(ctx: Context) {
     if (tab == 0) {
     ToggleRow(
         "Beim Einschalten des Geräts öffnen",
-        "IPVIO Stream startet automatisch, sobald der Fernseher oder die Box hochgefahren ist.",
+        "Blobby Streams  startet automatisch, sobald der Fernseher oder die Box hochgefahren ist.",
         General.autoStart
     ) { on ->
         General.setAutoStart(ctx, on)
@@ -2257,11 +2257,11 @@ private fun ApiKeysPhoneEntry(ctx: Context, intro: String, onKeys: (Map<String, 
 
 @Composable
 private fun AboutPage(ctx: Context, openUpdates: () -> Unit) {
-    Text("IPVIO Stream · Version " + appVersion(ctx), color = Color.White, fontSize = 18.sp)
+    Text("Blobby Streams  · Version " + appVersion(ctx), color = Color.White, fontSize = 18.sp)
     SettingBox {
-        Hint("IPVIO Stream ist ein Player und liefert selbst keine Inhalte. Nutze nur Quellen, für die du eine Berechtigung hast.")
+        Hint("Blobby Streams  ist ein Player und liefert selbst keine Inhalte. Nutze nur Quellen, für die du eine Berechtigung hast.")
         Hint("Dieses Produkt verwendet die TMDB-API, wird aber nicht von TMDB unterstützt oder zertifiziert. Wertungen: OMDb. Intro-Zeiten: TheIntroDB.")
-        Hint("IPVIO Stream ist freie Software unter der GNU General Public License v3 (GPL-3.0). Verwendete Bibliotheken: AndroidX/Jetpack Compose, Media3 (Apache 2.0), OkHttp, Coil (Apache 2.0), Jellyfin FFmpeg-Decoder (GPL-3.0), Schriften Outfit und Inter (SIL Open Font License).")
+        Hint("Blobby Streams  ist freie Software unter der GNU General Public License v3 (GPL-3.0). Verwendete Bibliotheken: AndroidX/Jetpack Compose, Media3 (Apache 2.0), OkHttp, Coil (Apache 2.0), Jellyfin FFmpeg-Decoder (GPL-3.0), Schriften Outfit und Inter (SIL Open Font License).")
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             PillButton("Systemeinstellungen der App") {
                 runCatching {

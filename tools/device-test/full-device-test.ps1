@@ -1,4 +1,4 @@
-# IPVIO Stream: full device test on your TV stick. This one file is all you need.
+# Blobby Streams : full device test on your TV stick. This one file is all you need.
 #   powershell -ExecutionPolicy Bypass -File .\full-device-test.ps1
 # It asks for the stick's IP and (optional) your playlist address at the start, then fetches everything it needs into the
 # folder ipvio-device-test\ next to this file: the test tool, adb, Python, ffmpeg and the test app from GitHub's CI.
@@ -53,7 +53,7 @@ function Get-Zip([string]$url, [string]$what, [string]$into) {
 }
 New-Item -ItemType Directory -Force $Tools | Out-Null
 
-Write-Host "IPVIO Stream device test" -ForegroundColor Cyan
+Write-Host "Blobby Streams  device test" -ForegroundColor Cyan
 
 # ---- the questions, all at the start
 $IpFile = Join-Path $Home_ "stick-ip.txt"

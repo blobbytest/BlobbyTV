@@ -1,4 +1,4 @@
-# How-to: IPVIO Stream step by step
+# How-to: Blobby Streams  step by step
 
 Every task has its own short guide. Labels in **bold** are the English labels in the app. `A > B` means: open A, then B.
 

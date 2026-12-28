@@ -33,14 +33,14 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.ipvio.stream"
+        applicationId = "com.blobbystreams.tv"
         minSdk = 24
         targetSdk = 37
         // Raise both for every release; the GitHub release tag must match versionName (e.g. tag "v1.1").
-        versionCode = 25
-        versionName = "1.6"
+        versionCode = 1
+        versionName = "1.0.0"
         // Name under the icon; the debug build overrides it (see buildTypes)
-        manifestPlaceholders["appLabel"] = "IPVIO Stream"
+        manifestPlaceholders["appLabel"] = "Blobby Streams TV"
 
         buildConfigField("String", "TMDB_KEY", "\"${secret("TMDB_KEY")}\"")
         buildConfigField("String", "OMDB_KEY", "\"${secret("OMDB_KEY")}\"")
@@ -64,7 +64,7 @@ android {
         // is not overwritten. Both apps can be installed side by side (own data, own name).
         debug {
             applicationIdSuffix = ".test"
-            manifestPlaceholders["appLabel"] = "IPVIO Stream"
+            manifestPlaceholders["appLabel"] = "Blobby Streams DEV"
         }
         release {
             if (hasKeystore) signingConfig = signingConfigs.getByName("release")
@@ -88,7 +88,7 @@ android {
         create("bench") {
             initWith(getByName("release"))
             applicationIdSuffix = ".test"
-            manifestPlaceholders["appLabel"] = "IPVIO Stream"
+            manifestPlaceholders["appLabel"] = "Blobby Streams TEST"
             signingConfig = signingConfigs.getByName("debug")
             matchingFallbacks += listOf("release")
             optimization {

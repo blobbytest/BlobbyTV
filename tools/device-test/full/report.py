@@ -203,7 +203,7 @@ def write_result(data, folder):
 def write(data, folder):
     d = data.get("device") or {}
     out = ['<!doctype html><html><head><meta charset="utf-8"><title>IPVIO device test</title><style>%s</style></head><body>' % STYLE,
-           "<h1>IPVIO Stream: device test</h1>",
+           "<h1>Blobby Streams : device test</h1>",
            "<p><b>Private: the pictures can show your channels and titles. Keep this file to yourself or look through it "
            "before you send it.</b></p>",
            '<div class="verdict">%s</div>' % "<br>".join(esc(l) for l in summary(data)),

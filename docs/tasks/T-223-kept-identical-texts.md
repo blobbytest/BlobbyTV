@@ -58,7 +58,7 @@ Format: English text, then the language codes where the text stays the same.
 | visible | es fr |
 | Animations | fr |
 | Minute | fr |
-| IPVIO Stream · Version | fr |
+| Blobby Streams  · Version | fr |
 | Director | es |
 | Source | fr |
 | Serif | bs es fr hr it nl sr tr |

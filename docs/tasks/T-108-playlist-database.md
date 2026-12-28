@@ -392,7 +392,7 @@ Release build (what users get):
    starting with "Database test write".
 5. Change the language choice in Settings: "Speed S8: language choice applied …".
 
-Test build (debug, app "IPVIO Stream" with the id `com.ipvio.stream.test`):
+Test build (debug, app "Blobby Streams " with the id `com.ipvio.stream.test`):
 6. Load or reload a playlist (a large one if possible). The log shows "Speed S7: database written … ms" and
    "Database test write: N titles, N episodes, N MB, insert … ms, ranks … ms, indexes … ms". The app must not close and the
    playlist must look exactly as before. Note the numbers and the size.

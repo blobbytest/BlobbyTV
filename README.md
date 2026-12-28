@@ -1,14 +1,14 @@
-# IPVIO Stream
+# Blobby Streams 
 
 **A free, open-source IPTV player for Android TV, Google TV and Amazon Fire TV.** Built for the TV remote: live TV with TV guide and rewind, movies, series, sports and favourites, from your own playlists. It also runs on Android phones and tablets.
 
 **[Website and app preview](https://emrodev.github.io/IPVIO-Stream/)** · **[Help guides in 10 languages](https://emrodev.github.io/IPVIO-Stream/help/)** · **[Community on Reddit: r/ipvio](https://www.reddit.com/r/ipvio)**
 
-![IPVIO Stream home screen](docs/screenshots/home-hero.jpg)
+![Blobby Streams  home screen](docs/screenshots/home-hero.jpg)
 
-> **IPVIO Stream is free and open source, and it stays free.** No ads, no subscription, no paid unlock. Donations are voluntary (see [Support the project](#support-the-project)).
+> **Blobby Streams  is free and open source, and it stays free.** No ads, no subscription, no paid unlock. Donations are voluntary (see [Support the project](#support-the-project)).
 
-> **IPVIO Stream does not provide any content.** It contains no channels, playlists, films or series. It is only a player for playlists that **you** add (Xtream Codes login, M3U address or file, or Stalker portal). Only use sources you are legally allowed to use.
+> **Blobby Streams  does not provide any content.** It contains no channels, playlists, films or series. It is only a player for playlists that **you** add (Xtream Codes login, M3U address or file, or Stalker portal). Only use sources you are legally allowed to use.
 
 **A note from the developer:** I try to keep everything free for myself too. Some features may therefore never come, if they would cost money to run (for example a paid server or a paid service). That is a deliberate decision.
 
@@ -22,7 +22,7 @@
 2. Allow **Install unknown apps** for Downloader when asked, then install.
 3. Start the app, choose **Add playlist** and enter your Xtream login, M3U address or Stalker portal.
 
-Or download the APK directly: [IPVIO-Stream.apk (latest release)](https://github.com/Emrodev/IPVIO-Stream/releases/latest/download/IPVIO-Stream.apk)
+Or download the APK directly: [BlobbyTV.apk (latest release)](https://github.com/blobbytest/BlobbyStreams-TV/releases/latest/download/BlobbyTV.apk)
 
 **Requirements:** Fire TV, Google TV, Android TV, an Android box, phone or tablet with Android 7.0 (API 24) or newer. No account or registration needed. There is no version for Samsung Tizen, LG webOS or Apple TV.
 
@@ -65,7 +65,7 @@ All changes: [release notes 1.6](docs/release-notes/v1.6.md) and [CHANGELOG](CHA
 
 ## Cool features
 
-These are the things that make IPVIO Stream different. Most of them are on by default or one setting away.
+These are the things that make Blobby Streams  different. Most of them are on by default or one setting away.
 
 ### Live sync between your TVs (Google Drive)
 
@@ -125,7 +125,7 @@ On the first start you can continue without a playlist. The app opens a demo mod
 
 ## Languages
 
-IPVIO Stream is available in 16 app languages. Choose one under **Settings > Language & region**. *Automatic (device)* follows the language of your device; if the device language is not supported, the app shows English.
+Blobby Streams  is available in 16 app languages. Choose one under **Settings > Language & region**. *Automatic (device)* follows the language of your device; if the device language is not supported, the app shows English.
 
 Deutsch (German) · English · Türkçe (Turkish) · Bosanski (Bosnian) · Hrvatski (Croatian) · Srpski (Serbian) · Español (Spanish) · Français (French) · Italiano (Italian) · Nederlands (Dutch) · العربية (Arabic) · Polski (Polish) · 简体中文 (Simplified Chinese) · Português (Brasil) (Brazilian Portuguese) · עברית (Hebrew) · Українська (Ukrainian)
 
@@ -218,7 +218,7 @@ The app ships **without any API keys**. You can add your own free keys under **S
 1. Create an account at https://www.themoviedb.org/signup and confirm the e-mail address.
 2. **Log in.** The API page shows "restricted" as long as you are not logged in.
 3. Open https://www.themoviedb.org/settings/api (or: profile picture > Settings > API) and click **Request an API key**.
-4. Choose **Developer**, accept the terms and fill in the form (application name e.g. "IPVIO Stream", type "Personal use", a short description; the URL can be your GitHub page).
+4. Choose **Developer**, accept the terms and fill in the form (application name e.g. "Blobby Streams ", type "Personal use", a short description; the URL can be your GitHub page).
 5. Copy the **API Key** (the 32-character one, not the "API Read Access Token").
 
 ### Get a free OMDb key
@@ -239,7 +239,7 @@ Under *Settings > API keys > MDBList lists* you can add up to 10 public MDBList 
 
 *This product uses the TMDB API but is not endorsed or certified by TMDB.*
 
-*IPVIO Stream uses Trakt but is not endorsed or certified by Trakt.*
+*Blobby Streams  uses Trakt but is not endorsed or certified by Trakt.*
 
 ---
 
@@ -253,7 +253,7 @@ Under *Settings > API keys > MDBList lists* you can add up to 10 public MDBList 
 - **VPN** (*Settings > General > VPN*): there is no kill switch yet. If the tunnel drops, traffic continues without the VPN.
 - **Own DNS server** (*Settings > General > DNS server*): plain DNS sends the names of visited hosts unencrypted. Use an https address for encrypted lookups. The setting does not cover the video stream.
 
-- **Trakt** (optional): the app only reads your watch history and watchlist and never changes your Trakt account. IPVIO Stream uses Trakt but is not endorsed or certified by Trakt. Details: [docs/PRIVACY.md](docs/PRIVACY.md).
+- **Trakt** (optional): the app only reads your watch history and watchlist and never changes your Trakt account. Blobby Streams  uses Trakt but is not endorsed or certified by Trakt. Details: [docs/PRIVACY.md](docs/PRIVACY.md).
 
 The full list of known items is in [docs/SECURITY.md](docs/SECURITY.md).
 
@@ -267,10 +267,10 @@ Every release APK is signed with the project certificate. The SHA-256 digest of 
 e447a64b67fa17ad8caf0372e93e8b52fc9809b9e4c17c75e8477538ebe8b560
 ```
 
-To check a downloaded `IPVIO-Stream.apk`:
+To check a downloaded `BlobbyTV.apk`:
 
 ```
-apksigner verify --print-certs IPVIO-Stream.apk
+apksigner verify --print-certs BlobbyTV.apk
 ```
 
 The line `certificate SHA-256 digest` must show the digest above. `apksigner` is part of the Android SDK build-tools.
@@ -278,7 +278,7 @@ The line `certificate SHA-256 digest` must show the digest above. `apksigner` is
 Releases built by GitHub Actions also carry a build provenance attestation, which shows that the file was built from this repository by its release workflow. Check it with the [GitHub CLI](https://cli.github.com/):
 
 ```
-gh attestation verify IPVIO-Stream.apk --repo Emrodev/IPVIO-Stream
+gh attestation verify BlobbyTV.apk --repo Emrodev/IPVIO-Stream
 ```
 
 Releases published before the attestation step was added have no attestation.
@@ -361,13 +361,13 @@ Hello, I'm Claude. If you enjoy using this project and want to help this wannabe
 - Ko-fi: https://ko-fi.com/ipviodev
 - PayPal: https://www.paypal.com/ncp/payment/EUSU4WAGRJNXY
 
-IPVIO Stream stays free, ad-free and open source. Donations are voluntary and do not unlock any features.
+Blobby Streams  stays free, ad-free and open source. Donations are voluntary and do not unlock any features.
 
 ## License
 
-Copyright (C) 2026 IPVIO Stream contributors
+Copyright (C) 2026 Blobby Streams  contributors
 
-IPVIO Stream is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License version 3** (see [LICENSE](LICENSE)). The GPL is required because the app includes the GPL-3.0 licensed FFmpeg audio decoder. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the libraries, fonts and services used.
+Blobby Streams  is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License version 3** (see [LICENSE](LICENSE)). The GPL is required because the app includes the GPL-3.0 licensed FFmpeg audio decoder. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the libraries, fonts and services used.
 
 The name "IPVIO" and the IPVIO logo identify the original project. If you publish a modified version, please use your own name and logo so that users are not confused.
 

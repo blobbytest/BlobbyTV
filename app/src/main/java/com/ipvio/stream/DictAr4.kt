@@ -189,7 +189,7 @@ Heute keine Spiele deiner Favoriten.¦لا توجد مباريات لمفضلا�
 Noch keine Teams gemerkt. Im Team Center gibt es „Team merken“.¦لم تحفظ أي فرق بعد. يمكنك حفظ الفرق من مركز الفرق عبر «حفظ الفريق».
 Design und Farbe¦التصميم واللون
 Berechtigung erteilt. Der Autostart ist bereit.¦تم منح الإذن. التشغيل التلقائي جاهز.
-Berechtigung fehlt noch. Bitte „Einstellung öffnen“ wählen und IPVIO Stream erlauben.¦الإذن مفقود بعد. يُرجى اختيار «فتح الإعدادات» والسماح لـ IPVIO Stream.
+Berechtigung fehlt noch. Bitte „Einstellung öffnen“ wählen und Blobby Streams  erlauben.¦الإذن مفقود بعد. يُرجى اختيار «فتح الإعدادات» والسماح لـ Blobby Streams .
 Hauptliste¦القائمة الرئيسية
 zusätzlich angezeigt¦معروضة إضافيًا
 Nicht mehr zusätzlich anzeigen¦إيقاف العرض الإضافي

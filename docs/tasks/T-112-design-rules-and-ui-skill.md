@@ -4,7 +4,7 @@ Status: done as documentation and tooling (3 Dec 2026). No app code changed.
 Branch: `claude/youthful-volta-v2p1ef`.
 
 ## Goal
-Give IPVIO Stream its own look instead of a generic app look, and keep it consistent. The maintainer picked every rule (buttons, radius, spacing, focus, motion, type, colours, cards, overlays, states, screens, player parts, logo) from visual drafts in eight rounds, four or five options per element. The result is written down as `docs/DESIGN.md`. A skill and a check script keep new code in line.
+Give Blobby Streams  its own look instead of a generic app look, and keep it consistent. The maintainer picked every rule (buttons, radius, spacing, focus, motion, type, colours, cards, overlays, states, screens, player parts, logo) from visual drafts in eight rounds, four or five options per element. The result is written down as `docs/DESIGN.md`. A skill and a check script keep new code in line.
 
 ## Affected files
 | File | Reason |

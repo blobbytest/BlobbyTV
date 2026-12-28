@@ -183,7 +183,7 @@ OK lange drücken = als gesehen markieren¦OK’i basılı tut = izlendi olarak 
 OK lange drücken = als ungesehen markieren¦OK’i basılı tut = izlenmedi olarak işaretle
 Tastatur des Geräts in der Suche¦Aramada cihazın klavyesi
 Aus: die eingebaute Tastatur der App. An: die Tastatur deines Geräts (z. B. Gboard) mit allen Sprachen, Sprachfunktion und Einfügen. Mit OK auf das Suchfeld wird sie geöffnet.¦Kapalı: uygulamanın kendi klavyesi. Açık: cihazının klavyesi (ör. Gboard), tüm dillerle, sesle yazma ve yapıştırma dahil. Arama alanında OK ile açılır.
-Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Favorileri, geçmişi ve ayarları cihazların arasında eşitler. Uygulama Google Drive’ında „IPVIO Stream Sync” klasörünü oluşturur ve yalnızca bu klasörü görür, başka hiçbir şeyi değil.
+Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Favorileri, geçmişi ve ayarları cihazların arasında eşitler. Uygulama Google Drive’ında „Blobby Streams  Sync” klasörünü oluşturur ve yalnızca bu klasörü görür, başka hiçbir şeyi değil.
 Playlists und API-Schlüssel mitsichern¦Playlist’leri ve API anahtarlarını da yedekle
 Verschlüsselt mit deinem Sync-Passwort. Ohne das Passwort kann niemand sie lesen, auch Google nicht.¦Eşitleme parolanla şifrelenir. Parola olmadan kimse okuyamaz, Google da okuyamaz.
 Sync-Passwort (mindestens 8 Zeichen)¦Eşitleme parolası (en az 8 karakter)
@@ -227,7 +227,7 @@ Diese Sicherung gibt es in Google Drive nicht mehr.¦Bu yedek artık Google Driv
 Diese Sicherung ist zu groß.¦Bu yedek çok büyük.
 Erstelle ein Backup, installiere die App neu und stelle das Backup wieder her.¦Yedek oluştur, uygulamayı yeniden yükle ve yedeği geri yükle.
 Hello, I'm Claude. If you enjoy using this project and want to help this wannabe developer keep building things (and occasionally understand what he's doing), feel free to support the project.¦Merhaba, ben Claude. Bu projeyi kullanmaktan keyif alıyorsan ve bu kendini geliştiren geliştiricinin yeni şeyler yapmasına (ve arada ne yaptığını anlamasına) yardımcı olmak istiyorsan, projeyi desteklemekten çekinme.
-IPVIO Stream is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦IPVIO Stream ücretsiz, reklamsız ve açık kaynaklıdır (GPL-3.0). Bağışlar isteğe bağlıdır ve hiçbir özelliğin kilidini açmaz.
+Blobby Streams  is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦Blobby Streams  ücretsiz, reklamsız ve açık kaynaklıdır (GPL-3.0). Bağışlar isteğe bağlıdır ve hiçbir özelliğin kilidini açmaz.
 There are no live channels. If there should be some, check Settings > Playlists: the content mode of this playlist may be set to movies & series only.¦Canlı kanal yok. Olması gerekiyorsa Ayarlar > Playlist’ler bölümüne bak: bu playlist’in içerik modu yalnızca filmler ve diziler olarak ayarlanmış olabilir.
 Die gespeicherten Zugangsdaten konnten nicht gelesen werden. Bitte füge die Playlist erneut hinzu.¦Kayıtlı giriş bilgileri okunamadı. Lütfen playlist’i yeniden ekle.
 Player-Tasten (Live TV)¦Oynatıcı düğmeleri (Live TV)
@@ -636,7 +636,7 @@ OK lange drücken = als gesehen markieren¦Drži OK = označi kao pogledano
 OK lange drücken = als ungesehen markieren¦Drži OK = označi kao nepogledano
 Tastatur des Geräts in der Suche¦Tastatura uređaja u pretrazi
 Aus: die eingebaute Tastatur der App. An: die Tastatur deines Geräts (z. B. Gboard) mit allen Sprachen, Sprachfunktion und Einfügen. Mit OK auf das Suchfeld wird sie geöffnet.¦Isključeno: ugrađena tastatura aplikacije. Uključeno: tastatura tvog uređaja (npr. Gboard) sa svim jezicima, glasovnim unosom i lijepljenjem. Otvara se s OK na polju za pretragu.
-Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Usklađuje favorite, historiju i postavke između tvojih uređaja. Aplikacija u tvom Google Driveu kreira mapu „IPVIO Stream Sync” i vidi samo tu mapu, ništa drugo.
+Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Usklađuje favorite, historiju i postavke između tvojih uređaja. Aplikacija u tvom Google Driveu kreira mapu „Blobby Streams  Sync” i vidi samo tu mapu, ništa drugo.
 Playlists und API-Schlüssel mitsichern¦Sigurnosno kopiraj i playliste i API ključeve
 Verschlüsselt mit deinem Sync-Passwort. Ohne das Passwort kann niemand sie lesen, auch Google nicht.¦Šifrirano tvojom lozinkom za sinhronizaciju. Bez lozinke ih nitko ne može pročitati, pa ni Google.
 Sync-Passwort (mindestens 8 Zeichen)¦Lozinka za sinhronizaciju (najmanje 8 znakova)
@@ -681,7 +681,7 @@ Diese Sicherung ist zu groß.¦Ova sigurnosna kopija je prevelika.
 Live-TV¦Live TV
 Erstelle ein Backup, installiere die App neu und stelle das Backup wieder her.¦Napravi sigurnosnu kopiju, ponovo instaliraj aplikaciju i vrati sigurnosnu kopiju.
 Hello, I'm Claude. If you enjoy using this project and want to help this wannabe developer keep building things (and occasionally understand what he's doing), feel free to support the project.¦Zdravo, ja sam Claude. Ako ti se sviđa ovaj projekt i želiš pomoći ovom početniku programeru da nastavi graditi stvari (i povremeno razumjeti što radi), slobodno podrži projekt.
-IPVIO Stream is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦IPVIO Stream je besplatan, bez reklama i otvorenog koda (GPL-3.0). Donacije su dobrovoljne i ne otključavaju nikakve funkcije.
+Blobby Streams  is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦Blobby Streams  je besplatan, bez reklama i otvorenog koda (GPL-3.0). Donacije su dobrovoljne i ne otključavaju nikakve funkcije.
 There are no live channels. If there should be some, check Settings > Playlists: the content mode of this playlist may be set to movies & series only.¦Nema live kanala. Ako bi ih trebalo biti, provjeri Postavke > Plejliste: način sadržaja ove plejliste možda je postavljen samo na filmove i serije.
 Die gespeicherten Zugangsdaten konnten nicht gelesen werden. Bitte füge die Playlist erneut hinzu.¦Sačuvani podaci za prijavu nisu mogli biti pročitani. Dodaj plejlistu ponovo.
 Player-Tasten (Live TV)¦Dugmad playera (Live TV)
@@ -1088,7 +1088,7 @@ OK lange drücken = als gesehen markieren¦Drži OK = označi kao pogledano
 OK lange drücken = als ungesehen markieren¦Drži OK = označi kao nepogledano
 Tastatur des Geräts in der Suche¦Tipkovnica uređaja u pretrazi
 Aus: die eingebaute Tastatur der App. An: die Tastatur deines Geräts (z. B. Gboard) mit allen Sprachen, Sprachfunktion und Einfügen. Mit OK auf das Suchfeld wird sie geöffnet.¦Isključeno: ugrađena tipkovnica aplikacije. Uključeno: tipkovnica tvog uređaja (npr. Gboard) sa svim jezicima, glasovnim unosom i lijepljenjem. Otvara se s OK na polju za pretraživanje.
-Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Usklađuje favorite, povijest i postavke između tvojih uređaja. Aplikacija u tvom Google Driveu stvara mapu „IPVIO Stream Sync” i vidi samo tu mapu, ništa drugo.
+Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Usklađuje favorite, povijest i postavke između tvojih uređaja. Aplikacija u tvom Google Driveu stvara mapu „Blobby Streams  Sync” i vidi samo tu mapu, ništa drugo.
 Playlists und API-Schlüssel mitsichern¦Sigurnosno kopiraj i popise i API ključeve
 Verschlüsselt mit deinem Sync-Passwort. Ohne das Passwort kann niemand sie lesen, auch Google nicht.¦Šifrirano tvojom lozinkom za sinkronizaciju. Bez lozinke ih nitko ne može pročitati, pa ni Google.
 Sync-Passwort (mindestens 8 Zeichen)¦Lozinka za sinkronizaciju (najmanje 8 znakova)
@@ -1133,7 +1133,7 @@ Diese Sicherung ist zu groß.¦Ova sigurnosna kopija prevelika je.
 Live-TV¦Live TV
 Erstelle ein Backup, installiere die App neu und stelle das Backup wieder her.¦Napravi sigurnosnu kopiju, ponovno instaliraj aplikaciju i vrati sigurnosnu kopiju.
 Hello, I'm Claude. If you enjoy using this project and want to help this wannabe developer keep building things (and occasionally understand what he's doing), feel free to support the project.¦Pozdrav, ja sam Claude. Ako ti se sviđa ovaj projekt i želiš pomoći ovom početniku programeru da nastavi graditi stvari (i povremeno razumjeti što radi), slobodno podrži projekt.
-IPVIO Stream is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦IPVIO Stream je besplatan, bez oglasa i otvorenog koda (GPL-3.0). Donacije su dobrovoljne i ne otključavaju nikakve značajke.
+Blobby Streams  is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦Blobby Streams  je besplatan, bez oglasa i otvorenog koda (GPL-3.0). Donacije su dobrovoljne i ne otključavaju nikakve značajke.
 There are no live channels. If there should be some, check Settings > Playlists: the content mode of this playlist may be set to movies & series only.¦Nema live kanala. Ako bi ih trebalo biti, provjeri Postavke > Popisi: način sadržaja ovog popisa možda je postavljen samo na filmove i serije.
 Die gespeicherten Zugangsdaten konnten nicht gelesen werden. Bitte füge die Playlist erneut hinzu.¦Spremljeni podaci za prijavu nisu se mogli pročitati. Dodaj popis ponovno.
 Player-Tasten (Live TV)¦Gumbi playera (Live TV)
@@ -1541,7 +1541,7 @@ OK lange drücken = als gesehen markieren¦Drži OK = označi kao pogledano
 OK lange drücken = als ungesehen markieren¦Drži OK = označi kao nepogledano
 Tastatur des Geräts in der Suche¦Tastatura uređaja u pretrazi
 Aus: die eingebaute Tastatur der App. An: die Tastatur deines Geräts (z. B. Gboard) mit allen Sprachen, Sprachfunktion und Einfügen. Mit OK auf das Suchfeld wird sie geöffnet.¦Isključeno: ugrađena tastatura aplikacije. Uključeno: tastatura tvog uređaja (npr. Gboard) sa svim jezicima, glasovnim unosom i lepljenjem. Otvara se sa OK na polju za pretragu.
-Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Usklađuje omiljene, istoriju i podešavanja između tvojih uređaja. Aplikacija u tvom Google Driveu pravi fasciklu „IPVIO Stream Sync” i vidi samo tu fasciklu, ništa drugo.
+Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Usklađuje omiljene, istoriju i podešavanja između tvojih uređaja. Aplikacija u tvom Google Driveu pravi fasciklu „Blobby Streams  Sync” i vidi samo tu fasciklu, ništa drugo.
 Playlists und API-Schlüssel mitsichern¦Pravi rezervnu kopiju i plejliste i API ključeve
 Verschlüsselt mit deinem Sync-Passwort. Ohne das Passwort kann niemand sie lesen, auch Google nicht.¦Šifrovano tvojom lozinkom za sinhronizaciju. Bez lozinke ih niko ne može pročitati, pa ni Google.
 Sync-Passwort (mindestens 8 Zeichen)¦Lozinka za sinhronizaciju (najmanje 8 znakova)
@@ -1586,7 +1586,7 @@ Diese Sicherung ist zu groß.¦Ova rezervna kopija je prevelika.
 Live-TV¦Live TV
 Erstelle ein Backup, installiere die App neu und stelle das Backup wieder her.¦Napravi rezervnu kopiju, ponovo instaliraj aplikaciju i vrati rezervnu kopiju.
 Hello, I'm Claude. If you enjoy using this project and want to help this wannabe developer keep building things (and occasionally understand what he's doing), feel free to support the project.¦Zdravo, ja sam Claude. Ako ti se sviđa ovaj projekat i želiš da pomogneš ovom početniku programeru da nastavi da pravi stvari (i povremeno shvati šta radi), slobodno podrži projekat.
-IPVIO Stream is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦IPVIO Stream je besplatan, bez reklama i otvorenog koda (GPL-3.0). Donacije su dobrovoljne i ne otključavaju nikakve funkcije.
+Blobby Streams  is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦Blobby Streams  je besplatan, bez reklama i otvorenog koda (GPL-3.0). Donacije su dobrovoljne i ne otključavaju nikakve funkcije.
 There are no live channels. If there should be some, check Settings > Playlists: the content mode of this playlist may be set to movies & series only.¦Nema live kanala. Ako bi ih trebalo biti, proveri Podešavanja > Plejliste: režim sadržaja ove plejliste možda je podešen samo na filmove i serije.
 Die gespeicherten Zugangsdaten konnten nicht gelesen werden. Bitte füge die Playlist erneut hinzu.¦Sačuvani podaci za prijavu nisu mogli da se pročitaju. Dodaj plejlistu ponovo.
 Player-Tasten (Live TV)¦Dugmad plejera (Live TV)
@@ -1991,7 +1991,7 @@ OK lange drücken = als gesehen markieren¦Mantener OK = marcar como visto
 OK lange drücken = als ungesehen markieren¦Mantener OK = marcar como no visto
 Tastatur des Geräts in der Suche¦Teclado del dispositivo en la búsqueda
 Aus: die eingebaute Tastatur der App. An: die Tastatur deines Geräts (z. B. Gboard) mit allen Sprachen, Sprachfunktion und Einfügen. Mit OK auf das Suchfeld wird sie geöffnet.¦Desactivado: el teclado integrado de la app. Activado: el teclado de tu dispositivo (p. ej. Gboard) con todos los idiomas, voz y pegar. Con OK sobre el campo de búsqueda se abre.
-Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Sincroniza favoritos, historial y ajustes entre tus dispositivos. La app crea la carpeta «IPVIO Stream Sync» en tu Google Drive y solo ve esa carpeta, nada más.
+Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Sincroniza favoritos, historial y ajustes entre tus dispositivos. La app crea la carpeta «Blobby Streams  Sync» en tu Google Drive y solo ve esa carpeta, nada más.
 Playlists und API-Schlüssel mitsichern¦Incluir también listas y claves de API en la copia
 Verschlüsselt mit deinem Sync-Passwort. Ohne das Passwort kann niemand sie lesen, auch Google nicht.¦Cifrado con tu contraseña de sincronización. Sin ella nadie puede leerlos, tampoco Google.
 Sync-Passwort (mindestens 8 Zeichen)¦Contraseña de sincronización (mínimo 8 caracteres)
@@ -2036,7 +2036,7 @@ Diese Sicherung ist zu groß.¦Esta copia es demasiado grande.
 Ton¦Sonido
 Erstelle ein Backup, installiere die App neu und stelle das Backup wieder her.¦Crea una copia de seguridad, vuelve a instalar la app y restaura la copia.
 Hello, I'm Claude. If you enjoy using this project and want to help this wannabe developer keep building things (and occasionally understand what he's doing), feel free to support the project.¦Hola, soy Claude. Si disfrutas usando este proyecto y quieres ayudar a este aspirante a desarrollador a seguir creando cosas (y de vez en cuando a entender lo que hace), no dudes en apoyar el proyecto.
-IPVIO Stream is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦IPVIO Stream es gratuito, sin anuncios y de código abierto (GPL-3.0). Las donaciones son voluntarias y no desbloquean ninguna función.
+Blobby Streams  is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦Blobby Streams  es gratuito, sin anuncios y de código abierto (GPL-3.0). Las donaciones son voluntarias y no desbloquean ninguna función.
 There are no live channels. If there should be some, check Settings > Playlists: the content mode of this playlist may be set to movies & series only.¦No hay canales en directo. Si debería haberlos, revisa Ajustes > Listas: el modo de contenido de esta lista puede estar configurado solo en películas y series.
 Fehler¦Error
 Die gespeicherten Zugangsdaten konnten nicht gelesen werden. Bitte füge die Playlist erneut hinzu.¦No se pudieron leer los datos de acceso guardados. Añade la lista de nuevo.
@@ -2448,7 +2448,7 @@ OK lange drücken = als gesehen markieren¦OK maintenu = marquer comme vu
 OK lange drücken = als ungesehen markieren¦OK maintenu = marquer comme non vu
 Tastatur des Geräts in der Suche¦Clavier de l’appareil dans la recherche
 Aus: die eingebaute Tastatur der App. An: die Tastatur deines Geräts (z. B. Gboard) mit allen Sprachen, Sprachfunktion und Einfügen. Mit OK auf das Suchfeld wird sie geöffnet.¦Désactivé : le clavier intégré de l’appli. Activé : le clavier de ton appareil (p. ex. Gboard) avec toutes les langues, la saisie vocale et le collage. Il s’ouvre avec OK sur le champ de recherche.
-Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Synchronise favoris, historique et réglages entre tes appareils. L’appli crée le dossier « IPVIO Stream Sync » dans ton Google Drive et ne voit que ce dossier, rien d’autre.
+Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Synchronise favoris, historique et réglages entre tes appareils. L’appli crée le dossier « Blobby Streams  Sync » dans ton Google Drive et ne voit que ce dossier, rien d’autre.
 Playlists und API-Schlüssel mitsichern¦Sauvegarder aussi les playlists et clés API
 Verschlüsselt mit deinem Sync-Passwort. Ohne das Passwort kann niemand sie lesen, auch Google nicht.¦Chiffré avec ton mot de passe de synchronisation. Sans lui, personne ne peut les lire, pas même Google.
 Sync-Passwort (mindestens 8 Zeichen)¦Mot de passe de synchronisation (8 caractères minimum)
@@ -2493,7 +2493,7 @@ Diese Sicherung ist zu groß.¦Cette sauvegarde est trop volumineuse.
 Vampir¦Vampire
 Erstelle ein Backup, installiere die App neu und stelle das Backup wieder her.¦Crée une sauvegarde, réinstalle l’appli et restaure la sauvegarde.
 Hello, I'm Claude. If you enjoy using this project and want to help this wannabe developer keep building things (and occasionally understand what he's doing), feel free to support the project.¦Bonjour, je suis Claude. Si tu aimes utiliser ce projet et que tu veux aider ce développeur en herbe à continuer de créer des choses (et à comprendre de temps en temps ce qu’il fait), n’hésite pas à soutenir le projet.
-IPVIO Stream is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦IPVIO Stream est gratuit, sans publicité et open source (GPL-3.0). Les dons sont facultatifs et ne débloquent aucune fonction.
+Blobby Streams  is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦Blobby Streams  est gratuit, sans publicité et open source (GPL-3.0). Les dons sont facultatifs et ne débloquent aucune fonction.
 There are no live channels. If there should be some, check Settings > Playlists: the content mode of this playlist may be set to movies & series only.¦Il n’y a pas de chaînes en direct. S’il devrait y en avoir, vérifie Réglages > Playlists : le mode de contenu de cette playlist est peut-être réglé sur films et séries uniquement.
 Die gespeicherten Zugangsdaten konnten nicht gelesen werden. Bitte füge die Playlist erneut hinzu.¦Les identifiants enregistrés n’ont pas pu être lus. Ajoute à nouveau la playlist.
 Player-Tasten (Live TV)¦Boutons du lecteur (Live TV)
@@ -2905,7 +2905,7 @@ OK lange drücken = als gesehen markieren¦Tieni OK = segna come visto
 OK lange drücken = als ungesehen markieren¦Tieni OK = segna come non visto
 Tastatur des Geräts in der Suche¦Tastiera del dispositivo nella ricerca
 Aus: die eingebaute Tastatur der App. An: die Tastatur deines Geräts (z. B. Gboard) mit allen Sprachen, Sprachfunktion und Einfügen. Mit OK auf das Suchfeld wird sie geöffnet.¦Disattivato: la tastiera integrata dell’app. Attivato: la tastiera del tuo dispositivo (ad es. Gboard) con tutte le lingue, dettatura e incolla. Si apre con OK sul campo di ricerca.
-Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Sincronizza preferiti, cronologia e impostazioni tra i tuoi dispositivi. L’app crea la cartella «IPVIO Stream Sync» nel tuo Google Drive e vede solo questa cartella, nient’altro.
+Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Sincronizza preferiti, cronologia e impostazioni tra i tuoi dispositivi. L’app crea la cartella «Blobby Streams  Sync» nel tuo Google Drive e vede solo questa cartella, nient’altro.
 Playlists und API-Schlüssel mitsichern¦Includi anche playlist e chiavi API nel backup
 Verschlüsselt mit deinem Sync-Passwort. Ohne das Passwort kann niemand sie lesen, auch Google nicht.¦Cifrato con la tua password di sincronizzazione. Senza di essa nessuno può leggerli, nemmeno Google.
 Sync-Passwort (mindestens 8 Zeichen)¦Password di sincronizzazione (almeno 8 caratteri)
@@ -2950,7 +2950,7 @@ Diese Sicherung ist zu groß.¦Questo backup è troppo grande.
 Ton¦Audio
 Erstelle ein Backup, installiere die App neu und stelle das Backup wieder her.¦Crea un backup, reinstalla l’app e ripristina il backup.
 Hello, I'm Claude. If you enjoy using this project and want to help this wannabe developer keep building things (and occasionally understand what he's doing), feel free to support the project.¦Ciao, sono Claude. Se ti piace usare questo progetto e vuoi aiutare questo aspirante sviluppatore a continuare a creare cose (e ogni tanto a capire cosa sta facendo), sentiti libero di sostenere il progetto.
-IPVIO Stream is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦IPVIO Stream è gratuito, senza pubblicità e open source (GPL-3.0). Le donazioni sono volontarie e non sbloccano alcuna funzione.
+Blobby Streams  is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦Blobby Streams  è gratuito, senza pubblicità e open source (GPL-3.0). Le donazioni sono volontarie e non sbloccano alcuna funzione.
 There are no live channels. If there should be some, check Settings > Playlists: the content mode of this playlist may be set to movies & series only.¦Non ci sono canali live. Se dovrebbero esserci, controlla Impostazioni > Playlist: la modalità di contenuto di questa playlist potrebbe essere impostata solo su film e serie.
 Die gespeicherten Zugangsdaten konnten nicht gelesen werden. Bitte füge die Playlist erneut hinzu.¦Non è stato possibile leggere i dati di accesso salvati. Aggiungi di nuovo la playlist.
 Player-Tasten (Live TV)¦Pulsanti del player (Live TV)
@@ -3339,7 +3339,7 @@ OK lange drücken = als gesehen markieren¦OK ingedrukt houden = markeren als be
 OK lange drücken = als ungesehen markieren¦OK ingedrukt houden = markeren als niet bekeken
 Tastatur des Geräts in der Suche¦Toetsenbord van het apparaat bij zoeken
 Aus: die eingebaute Tastatur der App. An: die Tastatur deines Geräts (z. B. Gboard) mit allen Sprachen, Sprachfunktion und Einfügen. Mit OK auf das Suchfeld wird sie geöffnet.¦Uit: het ingebouwde toetsenbord van de app. Aan: het toetsenbord van je apparaat (bijv. Gboard) met alle talen, spraakinvoer en plakken. Met OK op het zoekveld wordt het geopend.
-Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Synchroniseert favorieten, geschiedenis en instellingen tussen je apparaten. De app maakt de map “IPVIO Stream Sync” in je Google Drive aan en ziet alleen die map, verder niets.
+Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Synchroniseert favorieten, geschiedenis en instellingen tussen je apparaten. De app maakt de map “Blobby Streams  Sync” in je Google Drive aan en ziet alleen die map, verder niets.
 Playlists und API-Schlüssel mitsichern¦Ook playlists en API-sleutels meeback-uppen
 Verschlüsselt mit deinem Sync-Passwort. Ohne das Passwort kann niemand sie lesen, auch Google nicht.¦Versleuteld met je sync-wachtwoord. Zonder wachtwoord kan niemand ze lezen, ook Google niet.
 Sync-Passwort (mindestens 8 Zeichen)¦Sync-wachtwoord (minimaal 8 tekens)
@@ -3415,7 +3415,7 @@ Nur eine Seite zurücksetzen? Jede Einstellungsseite hat unten ihren eigenen Zur
 Beim Markieren einer Auswahl zeigt die Vorschau sofort die Wirkung, OK übernimmt sie.¦Als je een keuze markeert, toont het voorbeeld meteen het effect; OK past het toe.
 Erstelle ein Backup, installiere die App neu und stelle das Backup wieder her.¦Maak een back-up, installeer de app opnieuw en zet de back-up terug.
 Hello, I'm Claude. If you enjoy using this project and want to help this wannabe developer keep building things (and occasionally understand what he's doing), feel free to support the project.¦Hallo, ik ben Claude. Als je dit project graag gebruikt en deze aspirant-ontwikkelaar wilt helpen om dingen te blijven bouwen (en af en toe te begrijpen wat hij doet), steun het project dan gerust.
-IPVIO Stream is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦IPVIO Stream is gratis, reclamevrij en open source (GPL-3.0). Donaties zijn vrijwillig en ontgrendelen geen functies.
+Blobby Streams  is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦Blobby Streams  is gratis, reclamevrij en open source (GPL-3.0). Donaties zijn vrijwillig en ontgrendelen geen functies.
 There are no live channels. If there should be some, check Settings > Playlists: the content mode of this playlist may be set to movies & series only.¦Er zijn geen live zenders. Als die er wel zouden moeten zijn, kijk dan bij Instellingen > Playlists: de inhoudsmodus van deze playlist staat mogelijk op alleen films en series.
 Die gespeicherten Zugangsdaten konnten nicht gelesen werden. Bitte füge die Playlist erneut hinzu.¦De opgeslagen inloggegevens konden niet worden gelezen. Voeg de playlist opnieuw toe.
 Player-Tasten (Live TV)¦Playerknoppen (Live tv)
@@ -3667,7 +3667,7 @@ Aktualisierung fehlgeschlagen: {0}¦فشل التحديث: {0}
 Playlist komplett neu laden¦إعادة تحميل قائمة التشغيل بالكامل
 Erstelle ein Backup, installiere die App neu und stelle das Backup wieder her.¦أنشئ نسخة احتياطية، ثم أعد تثبيت التطبيق واستعد النسخة.
 Hello, I'm Claude. If you enjoy using this project and want to help this wannabe developer keep building things (and occasionally understand what he's doing), feel free to support the project.¦مرحباً، أنا Claude. إذا أعجبك استخدام هذا المشروع وأردت مساعدة هذا المطوّر الطموح على مواصلة بناء الأشياء (وفهم ما يفعله أحياناً)، فلا تتردد في دعم المشروع.
-IPVIO Stream is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦IPVIO Stream مجاني وخالٍ من الإعلانات ومفتوح المصدر (GPL-3.0). التبرعات اختيارية ولا تفتح أي ميزة.
+Blobby Streams  is free, ad-free and open source (GPL-3.0). Donations are voluntary and do not unlock any features.¦Blobby Streams  مجاني وخالٍ من الإعلانات ومفتوح المصدر (GPL-3.0). التبرعات اختيارية ولا تفتح أي ميزة.
 There are no live channels. If there should be some, check Settings > Playlists: the content mode of this playlist may be set to movies & series only.¦لا توجد قنوات مباشرة. إذا كان يجب أن تكون هناك قنوات، فتحقق من الإعدادات > قوائم التشغيل: ربما ضُبط وضع المحتوى لهذه القائمة على الأفلام والمسلسلات فقط.
 Im YouTube öffnen¦فتح في YouTube
 Privat machen¦اجعلها خاصة
@@ -4201,7 +4201,7 @@ OK lange drücken = als gesehen markieren¦Segurar OK = marcar como assistido
 OK lange drücken = als ungesehen markieren¦Segurar OK = marcar como não assistido
 Tastatur des Geräts in der Suche¦Teclado do aparelho na pesquisa
 Aus: die eingebaute Tastatur der App. An: die Tastatur deines Geräts (z. B. Gboard) mit allen Sprachen, Sprachfunktion und Einfügen. Mit OK auf das Suchfeld wird sie geöffnet.¦Desligado: o teclado embutido do app. Ligado: o teclado do seu aparelho (ex.: Gboard) com todos os idiomas, voz e colar. Com OK no campo de pesquisa ele abre.
-Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Sincroniza favoritos, histórico e configurações entre seus dispositivos. O app cria a pasta “IPVIO Stream Sync” no seu Google Drive e só vê essa pasta, nada mais.
+Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.¦Sincroniza favoritos, histórico e configurações entre seus dispositivos. O app cria a pasta “Blobby Streams  Sync” no seu Google Drive e só vê essa pasta, nada mais.
 Playlists und API-Schlüssel mitsichern¦Incluir também playlists e chaves de API no backup
 Verschlüsselt mit deinem Sync-Passwort. Ohne das Passwort kann niemand sie lesen, auch Google nicht.¦Criptografado com sua senha de sincronização. Sem ela ninguém consegue ler, nem o Google.
 Sync-Passwort (mindestens 8 Zeichen)¦Senha de sincronização (mínimo de 8 caracteres)
@@ -4505,7 +4505,7 @@ Originalgröße¦Оригінальний розмір
 Täglich automatisch sichern¦Автоматичне резервне копіювання щодня
 Sichert einmal am Tag im Hintergrund in Google Drive, nur im WLAN oder LAN, nicht im Mobilfunk. Mit Sync-Passwort werden auch Playlists mitgesichert. Das Sync-Passwort wird dafür auf diesem Gerät gespeichert.¦Раз на день виконує резервне копіювання на Google Drive у фоновому режимі, лише через Wi-Fi або LAN, не через мобільний інтернет. Із паролем синхронізації також копіюються плейлисти. Пароль синхронізації для цього зберігається на цьому пристрої.
 Aufnahmen in Google Drive kopieren¦Копіювати записи на Google Drive
-Jede fertige Aufnahme wird zusätzlich in deinen Google-Drive-Ordner „IPVIO Stream Sync“ hochgeladen, nur im WLAN oder LAN. Die Aufnahme bleibt auf dem Gerät; sie wird nie automatisch gelöscht. Aufnahmen sind groß und brauchen Platz in deinem Drive.¦Кожен завершений запис також завантажується у вашу теку «IPVIO Stream Sync» на Google Drive, лише через Wi-Fi або LAN. Запис залишається на пристрої; його ніколи не видаляють автоматично. Записи великі й займають місце на вашому Drive.
+Jede fertige Aufnahme wird zusätzlich in deinen Google-Drive-Ordner „Blobby Streams  Sync“ hochgeladen, nur im WLAN oder LAN. Die Aufnahme bleibt auf dem Gerät; sie wird nie automatisch gelöscht. Aufnahmen sind groß und brauchen Platz in deinem Drive.¦Кожен завершений запис також завантажується у вашу теку «Blobby Streams  Sync» на Google Drive, лише через Wi-Fi або LAN. Запис залишається на пристрої; його ніколи не видаляють автоматично. Записи великі й займають місце на вашому Drive.
 In Drive kopieren¦Копіювати на Drive
 In Drive¦На Drive
 """

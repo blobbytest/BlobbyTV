@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pre-release check for IPVIO Stream (read only, changes nothing).
+"""Pre-release check for Blobby Streams  (read only, changes nothing).
 
 Run it on the branch you want to release (normally `dev`, after the release commit).
 It compares against the last release (default: origin/main) and checks:
@@ -530,7 +530,7 @@ def check_further(vn):
 
 
 def print_report(head_label, vn, vc):
-    print(f"Pre-release check: IPVIO Stream {vn} (versionCode {vc}), base {BASE}")
+    print(f"Pre-release check: Blobby Streams  {vn} (versionCode {vc}), base {BASE}")
     print(f"Branch: {git('rev-parse', '--abbrev-ref', 'HEAD').stdout.strip()}  commit {git('rev-parse', '--short', 'HEAD').stdout.strip()}")
     print()
     sections = []

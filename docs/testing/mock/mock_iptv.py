@@ -1,4 +1,4 @@
-"""Mock IPTV provider for testing IPVIO Stream on the Android TV emulator. No real provider or account needed.
+"""Mock IPTV provider for testing Blobby Streams  on the Android TV emulator. No real provider or account needed.
 
 One process answers as all source types the app supports, from the same catalogue (mockdata.py):
   Xtream    http://10.0.2.2:PORT/get.php?username=demo&password=demo&type=m3u_plus   (+ player_api.php, xmltv.php)

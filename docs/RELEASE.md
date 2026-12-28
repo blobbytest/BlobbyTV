@@ -1,6 +1,6 @@
 # Releasing a new version
 
-IPVIO Stream checks the latest GitHub release once a day and offers the update in the bell at the top right.
+Blobby Streams  checks the latest GitHub release once a day and offers the update in the bell at the top right.
 It reads `update.json`, a small file you attach to every release (section 3). Without that file it falls back to the GitHub API.
 Android installs an update **over** the old app (and keeps playlists, favorites, history and settings) only if
 both APKs are signed with **the same key**. Lose the key and every user has to uninstall and start from scratch.
@@ -52,7 +52,7 @@ Run `/pre-release-check` in Claude Code, or `python3 .claude/scripts/pre-release
 
 A new version only installs over the old one when both APKs have the **same signing certificate**. If they differ, Android refuses the update and every user has to uninstall the app and lose local data. That must never happen. Do this **before** merging `dev` into `main` (the merge starts the release):
 
-1. Note the certificate of the **published** APK: download `IPVIO-Stream.apk` from `releases/latest`, run `apksigner verify --print-certs IPVIO-Stream.apk` (build-tools of the Android SDK) and note `Signer #1 certificate SHA-256 digest`.
+1. Note the certificate of the **published** APK: download `BlobbyTV.apk` from `releases/latest`, run `apksigner verify --print-certs BlobbyTV.apk` (build-tools of the Android SDK) and note `Signer #1 certificate SHA-256 digest`.
 2. Note the same digest of the **new** build: the `Verify signature` step of the release job prints it (`V2 Signer: certificate SHA-256 digest`), or run the same command on the APK of the new build.
 3. The two digests must be equal. If they differ, **stop**: do not merge into `main`. Decide with the maintainer how existing users are moved (a change of key always needs a plan).
 4. After the release job: its `Verify signature` line must equal the digest of the previous release. Write the checked value below.
@@ -65,37 +65,37 @@ A new version only installs over the old one when both APKs have the **same sign
 
 ### Build provenance (issue #68)
 
-After the step "Create IPVIO-Stream.apk and update.json", `release.yml` runs `actions/attest-build-provenance` (pinned to a commit SHA, tag v4.2.2) on `IPVIO-Stream.apk`. The release job has the permissions `id-token: write` and `attestations: write` for this; the top-level permissions stay `contents: read`. The attestation is stored by GitHub, not as a release asset. The README section "Verify the APK" shows the certificate digest above and the two commands for users:
+After the step "Create BlobbyTV.apk and update.json", `release.yml` runs `actions/attest-build-provenance` (pinned to a commit SHA, tag v4.2.2) on `BlobbyTV.apk`. The release job has the permissions `id-token: write` and `attestations: write` for this; the top-level permissions stay `contents: read`. The attestation is stored by GitHub, not as a release asset. The README section "Verify the APK" shows the certificate digest above and the two commands for users:
 
-- `apksigner verify --print-certs IPVIO-Stream.apk` (the digest must equal the one above)
-- `gh attestation verify IPVIO-Stream.apk --repo Emrodev/IPVIO-Stream`
+- `apksigner verify --print-certs BlobbyTV.apk` (the digest must equal the one above)
+- `gh attestation verify BlobbyTV.apk --repo Emrodev/IPVIO-Stream`
 
 After every release, run both on the downloaded APK. The manual fallback (steps below) produces no attestation. Releases before the first run of this step have none.
 
 1. In `app/build.gradle.kts` raise `versionCode` (by 1) and `versionName` (e.g. `"1.2"`).
 2. Build the signed APK: `gradlew assembleRelease` (or Build > Generate Signed App Bundle / APK).
    The file is `app/build/outputs/apk/release/app-release.apk`.
-3. Rename it to **`IPVIO-Stream.apk`**.
+3. Rename it to **`BlobbyTV.apk`**.
 4. Create `update.json` for exactly this APK (section 3).
 5. On GitHub: **Releases > Draft a new release**
    - Tag: `v` + versionName, e.g. `v1.2` (the app compares this tag with its own version)
-   - Title: `IPVIO Stream ` + versionName, e.g. `IPVIO Stream 1.2`
+   - Title: `Blobby Streams  ` + versionName, e.g. `Blobby Streams  1.2`
    - Notes: paste `docs/release-notes/v<versionName>.md` (written from `CHANGELOG.md` with `docs/release-notes/TEMPLATE.md`).
      If the app falls back to the GitHub API, it shows the first four non-heading lines of this text, so the highlights come first
-   - Attach **both** `IPVIO-Stream.apk` and `update.json`
+   - Attach **both** `BlobbyTV.apk` and `update.json`
    - **Publish release** (not "pre-release", the app ignores those)
 6. Check: open `https://github.com/Emrodev/IPVIO-Stream/releases/latest/download/update.json` in a browser. It must show your JSON.
 
 The download link in the README and the Downloader code always point to the newest release:
-`https://github.com/Emrodev/IPVIO-Stream/releases/latest/download/IPVIO-Stream.apk`
+`https://github.com/blobbytest/BlobbyStreams-TV/releases/latest/download/BlobbyTV.apk`
 
 ## 3. update.json (Windows)
 
 The app downloads `https://github.com/Emrodev/IPVIO-Stream/releases/latest/download/update.json` first. It contains the
 SHA-256 of the APK, so the app can reject a damaged download before the installer opens.
 
-1. Put the final `IPVIO-Stream.apk` in a folder, open **Command Prompt** there (type `cmd` in the folder's address bar).
-2. Run `certutil -hashfile IPVIO-Stream.apk SHA256`.
+1. Put the final `BlobbyTV.apk` in a folder, open **Command Prompt** there (type `cmd` in the folder's address bar).
+2. Run `certutil -hashfile BlobbyTV.apk SHA256`.
    The second line is the hash: 64 characters `0-9 a-f`. Older Windows versions print it with spaces; the app ignores spaces and upper/lower case.
 3. Create `update.json` with Notepad (save as **UTF-8**, file type "All files", name exactly `update.json`):
 
@@ -103,7 +103,7 @@ SHA-256 of the APK, so the app can reject a damaged download before the installe
 {
   "versionCode": 5,
   "versionName": "1.4",
-  "apk": "IPVIO-Stream.apk",
+  "apk": "BlobbyTV.apk",
   "sha256": "PASTE-THE-64-CHARACTER-HASH-HERE",
   "minSupportedCode": 0,
   "mandatory": false,
@@ -133,7 +133,7 @@ Rules:
 
 - Within a day the bell shows a red dot and "Update available: version 1.2". One click downloads and opens the installer.
 - Settings > Updates: check now, install, or turn off the automatic check.
-- The first time, Android asks to allow "Install unknown apps" for IPVIO Stream.
+- The first time, Android asks to allow "Install unknown apps" for Blobby Streams .
 
 Version 1.0 has no update check yet, so 1.0 users install 1.1 once by hand (Downloader code or link). From 1.1 on it works from inside the app.
 

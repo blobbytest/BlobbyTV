@@ -1,6 +1,6 @@
 ---
 name: pre-release-check
-description: Run the full pre-release check of IPVIO Stream before a release is merged or published. Checks versions, that every new text is translated into every UI language, the signing certificate, documentation, the menu paths in the What's new notes, and the behaviour register. Use when the maintainer says "release", "pre-release", "ready to release", prepares a release/* branch, or before merging dev into main.
+description: Run the full pre-release check of Blobby Streams  before a release is merged or published. Checks versions, that every new text is translated into every UI language, the signing certificate, documentation, the menu paths in the What's new notes, and the behaviour register. Use when the maintainer says "release", "pre-release", "ready to release", prepares a release/* branch, or before merging dev into main.
 ---
 
 # Pre-release check

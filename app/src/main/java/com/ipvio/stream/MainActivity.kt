@@ -110,6 +110,29 @@ class MainActivity : ComponentActivity() {
         Boomer.init(this); StartPerf.step("Boomer.init")
         HomeLayout.init(this); BoomerLayout.init(this); StartPerf.step("HomeLayout+BoomerLayout")
         SidebarPrefs.init(this); StartPerf.step("SidebarPrefs.init")
+
+
+
+// Apply Blobby Streams design on first launch
+        if (!pick) {
+            val brandingPrefs = Profiles.sp(this, "blobby_branding")
+
+            if (!brandingPrefs.getBoolean("initial_design_applied", false)) {
+                Look.DESIGNS
+                    .firstOrNull { it.name == "Blobby Streams" }
+                    ?.let { design ->
+                        AppSettings.applyDesign(this, design)
+
+                        brandingPrefs.edit()
+                            .putBoolean("initial_design_applied", true)
+                            .apply()
+                    }
+            }
+        }
+
+
+
+
         Config.init(this)
         Config.initSubs(this); StartPerf.step("Config.init+initSubs")
         LiveSettings.init(this); StartPerf.step("LiveSettings.init")

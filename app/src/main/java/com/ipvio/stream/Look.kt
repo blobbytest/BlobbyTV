@@ -21,12 +21,17 @@ class BgPreset(val name: String, val bg: Int, val surf: Int, val surf2: Int)
  * so when switching the whole app changes immediately without any screen having to be adjusted.
  */
 object Look {
+
+    //blobby accent
+    const val BLOBBY_ACCENT = 12
+    const val BLOBBY_BG = 15
+
     /** Default design: light green #4ADE80 (highlight #86EFAC) on navy #0B0F19. */
     const val BRAND_GREEN = 0x4ADE80
     const val BRAND_GREEN_HI = 0x86EFAC
     const val BRAND_NAVY = 0x0B0F19
     /** Default: IPVIO green on navy (round 13e: the design colors were removed again). */
-    const val DEFAULT_ACCENT = 0
+    const val DEFAULT_ACCENT = BLOBBY_ACCENT
     /**
      * T-126 (DESIGN.md 2.1): default background of a NEW install is "Tiefblau" (#070B14), index 4 in [BGS].
      * Whoever already has a stored choice keeps it; see [LookDefaultsLogic].
@@ -36,6 +41,8 @@ object Look {
     const val LEGACY_BG = LookDefaultsLogic.LEGACY_BG
 
     val ACCENTS = listOf(
+
+        //Blobby Player color
         AccentPreset("IPVIO", BRAND_GREEN, BRAND_GREEN_HI),
         AccentPreset("Violett & Türkis", 0x7C5CFF, 0x00D4C8),
         AccentPreset("Ozean", 0x2F6FE0, 0x5CD6FF),
@@ -49,7 +56,9 @@ object Look {
         AccentPreset("Purpur", 0x7E22CE, 0xE879F9),
         // T-215: lighter than before (#475569 / #E2E8F0): colour 1 reaches 3:1 on every background (text on it turns dark),
         // colour 2 is no longer almost white, so it is not mistaken for the white focus. Same position, so stored choices stay.
-        AccentPreset("Schiefer", 0x7C8BA1, 0xB8C2D0)
+        AccentPreset("Schiefer", 0x7C8BA1, 0xB8C2D0),
+        AccentPreset("Blobby Streams", 0xF4A9CE, 0xF6E39A)
+
     )
     /** Color swatches for the custom color (2 rows of 10). */
     val SWATCHES = listOf(
@@ -76,7 +85,8 @@ object Look {
         BgPreset("Aubergine", 0x150A26, 0x23123D, 0x341C58),
         BgPreset("Königsblau", 0x07123F, 0x0E1D5E, 0x172C80),
         BgPreset("Moos", 0x1A211C, 0x273029, 0x333E36),
-        BgPreset("Stahl", 0x1B1F25, 0x272C34, 0x353B45)
+        BgPreset("Stahl", 0x1B1F25, 0x272C34, 0x353B45),
+        BgPreset("Blobby Dark", 0x101014, 0x1B1A21, 0x28252F)
     )
 
     /**
@@ -96,6 +106,7 @@ object Look {
         ReadyDesign("Waldschrat", 3, 8),
         ReadyDesign("Mitternachtssnack", 6, 2),
         ReadyDesign("Sonnenbrand", 4, 9),
+
         // T-497: complete looks
         full(
             "Klartext", 8, StyleLogic.MINIMAL,
@@ -139,7 +150,32 @@ object Look {
             "Cockpit", 2, StyleLogic.COMPACT,
             ReadyDesignLogic.base(StyleLogic.COMPACT, 14), ReadyDesignLogic.INTER, ReadyDesignLogic.TEXT_SMALL, FocusLogic.ACCENT,
             "Viel auf einmal in Stahlgrau und Blau: kleine Schrift und Karten, Menü oben, klassische Startseite."
-        )
+
+
+        ),
+
+
+        //blobby theme full
+                full(
+                "Blobby Streams",
+        BLOBBY_ACCENT,
+        StyleLogic.SOFT,
+        ReadyDesignLogic.base(
+            StyleLogic.SOFT,
+            BLOBBY_BG
+        ).copy(
+            menuPos = StyleLogic.MENU_LEFT,
+            menuLabels = true,
+            heroSec = 9,
+            trailerHome = false,
+            cardArt = 0,
+            previewStyle = 0
+        ),
+        ReadyDesignLogic.OUTFIT,
+        ReadyDesignLogic.TEXT_NORMAL,
+        FocusLogic.ACCENT,
+        "Pastel pink and yellow on a premium dark background."
+    )
     )
 
     /** Default: 85 % (index 1) – shows more content, elements stay easy to read. */
@@ -150,9 +186,9 @@ object Look {
 
     var accentIdx by mutableIntStateOf(DEFAULT_ACCENT)
     /** Custom color 1 (surfaces, buttons, bars). */
-    var custom by mutableIntStateOf(BRAND_GREEN)
+    var custom by mutableIntStateOf(0xF4A9CE)
     /** Custom color 2 (highlight, text and frame on the background); -1 = automatic from color 1. */
-    var custom2 by mutableIntStateOf(-1)
+    var custom2 by mutableIntStateOf(0xF6E39A)
     var bgIdx by mutableIntStateOf(DEFAULT_BG)
     /** Animation level chosen in Settings > "Design and color" (0 off, 1 subtle, 2 normal); stored as `look_motion`. */
     var motionChoice by mutableIntStateOf(2)

@@ -191,7 +191,7 @@ object TraktSync {
 
     private fun get(path: String, clientId: String, access: String): Resp? = try {
         val b = Request.Builder().url(TraktSyncLogic.API_URL + path)
-        TraktSyncLogic.headers(clientId, access, "IPVIO Stream/" + BuildConfig.VERSION_NAME).forEach { (k, v) -> b.header(k, v) }
+        TraktSyncLogic.headers(clientId, access, "Blobby Streams /" + BuildConfig.VERSION_NAME).forEach { (k, v) -> b.header(k, v) }
         Net.base.newCall(b.get().build()).execute().use { r ->
             Resp(r.code, r.body?.string().orEmpty(), r.header("X-Pagination-Page-Count")?.trim()?.toIntOrNull())
         }
@@ -203,7 +203,7 @@ object TraktSync {
     private fun refresh(t: TraktLogic.Tokens, clientId: String): Pair<Int?, TraktLogic.Tokens?> {
         val body = TraktSyncLogic.refreshBody(t.refresh, clientId, TraktLogic.REDIRECT_URI).toRequestBody(JSON)
         val (code, raw) = try {
-            Net.base.newCall(Request.Builder().url(TraktLogic.TOKEN_URL).header("User-Agent", "IPVIO Stream/" + BuildConfig.VERSION_NAME).post(body).build()).execute().use { r ->
+            Net.base.newCall(Request.Builder().url(TraktLogic.TOKEN_URL).header("User-Agent", "Blobby Streams /" + BuildConfig.VERSION_NAME).post(body).build()).execute().use { r ->
                 if (!r.isSuccessful) return r.code to null
                 r.code to r.body?.string().orEmpty()
             }

@@ -10,7 +10,7 @@ Topics: [General](#general) · [Installing and updating](#installing-and-updatin
 
 ## General
 
-**Is IPVIO Stream free?**
+**Is Blobby Streams  free?**
 Yes. It is free and open source (GPL-3.0). It is ad-free, and donations are voluntary and unlock nothing. The developer tries to keep everything free for himself too. Some features may therefore not come at all, if they would cost money to run (for example a paid service). That is a deliberate decision, not an oversight.
 
 **Does the app include channels, films or series?**
@@ -58,7 +58,7 @@ A window appears at the start when there is a new version. Or open **Settings > 
 Install the APK from the official release. An APK signed by someone else cannot replace the installed app without removing your data.
 
 **Google Play Protect says "harmful app blocked" when I install the APK.**
-This was reported on two Xiaomi TV boxes (Android TV 9) with version 1.4.4 (issue #129). Play Protect gives no reason, and nothing in the app is known to trigger it. Before you install, check that the file is the official one: the SHA-256 digest of the signing certificate must match the one in the README section "Verify the APK" (`apksigner verify --print-certs IPVIO-Stream.apk`). If you trust the file, use the choice "Install anyway" in the Play Protect window when it is offered (under "More details"); on some boxes the window offers no such choice and the install fails (ADB: `INSTALL_FAILED_VERIFICATION_FAILURE`). Turning Play Protect off for the install is your own decision; turn it on again afterwards. The project cannot change how Play Protect rates an app. We have not found a fix yet.
+This was reported on two Xiaomi TV boxes (Android TV 9) with version 1.4.4 (issue #129). Play Protect gives no reason, and nothing in the app is known to trigger it. Before you install, check that the file is the official one: the SHA-256 digest of the signing certificate must match the one in the README section "Verify the APK" (`apksigner verify --print-certs BlobbyTV.apk`). If you trust the file, use the choice "Install anyway" in the Play Protect window when it is offered (under "More details"); on some boxes the window offers no such choice and the install fails (ADB: `INSTALL_FAILED_VERIFICATION_FAILURE`). Turning Play Protect off for the install is your own decision; turn it on again afterwards. The project cannot change how Play Protect rates an app. We have not found a fix yet.
 
 ## Playlists
 

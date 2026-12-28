@@ -4,7 +4,7 @@
 
 The app must feel instant: a page is there when it opens, a screen change shows at once, a channel change shows the picture at
 once, the first start does not wait, search results come without stutter or logic errors. Compare with two open-source apps the
-maintainer finds smooth, IMD TV and VesperTV, and bring what makes them fast into IPVIO Stream. Test on a branch first.
+maintainer finds smooth, IMD TV and VesperTV, and bring what makes them fast into Blobby Streams . Test on a branch first.
 
 ## Sources
 

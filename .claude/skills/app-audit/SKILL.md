@@ -1,6 +1,6 @@
 ---
 name: app-audit
-description: Full audit of IPVIO Stream (bugs, crashes, speed, memory, UI, UX, wording, security, tech debt). Two modes. "/app-audit night" does everything in one go, one session per area and per problem, in parallel, collected on one branch, fixed and optimised by the morning. "/app-audit" does one stage per chat, findings only, and names the next stage with model and effort. Use when the maintainer says "audit", "analyse the whole app", "app-audit", "night run" or "next audit stage".
+description: Full audit of Blobby Streams  (bugs, crashes, speed, memory, UI, UX, wording, security, tech debt). Two modes. "/app-audit night" does everything in one go, one session per area and per problem, in parallel, collected on one branch, fixed and optimised by the morning. "/app-audit" does one stage per chat, findings only, and names the next stage with model and effort. Use when the maintainer says "audit", "analyse the whole app", "app-audit", "night run" or "next audit stage".
 ---
 
 # App audit

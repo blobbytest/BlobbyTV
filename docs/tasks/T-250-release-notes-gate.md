@@ -9,7 +9,7 @@ Before a release is published, fail the release when the notes file is missing, 
 
 ## Affected files
 
-- `.github/workflows/release.yml` (new step before "Create IPVIO-Stream.apk and update.json"; needs approval, section 6).
+- `.github/workflows/release.yml` (new step before "Create BlobbyTV.apk and update.json"; needs approval, section 6).
 - `.claude/scripts/check-release-notes.sh` (existing script, to be reused or checked; **unverified** whether it already covers the 300-character rule).
 
 ## Acceptance criteria

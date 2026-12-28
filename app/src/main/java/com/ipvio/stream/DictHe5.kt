@@ -118,7 +118,7 @@ Auf dem Handy im Querformat¦תצוגה לרוחב בטלפונים
 Die App ist für den Fernseher gebaut und wirkt quer am besten. Aus: dreht mit dem Gerät. Im Player: Tippen zeigt die Steuerung, Doppeltippen links/rechts spult, in der Mitte Pause.¦האפליקציה בנויה לטלוויזיה ונראית הכי טוב לרוחב. כבוי: מסתובבת עם המכשיר. בנגן: הקשה מציגה את הפקדים, הקשה כפולה בימין או בשמאל מדלגת, ובאמצע משהה.
 Oder mit der Handy-Kamera scannen¦או סרוק במצלמת הטלפון
 QR-Code scannen¦סרוק קוד QR
-Unterstütze IPVIO Stream¦תמוך ב-IPVIO Stream
+Unterstütze Blobby Streams ¦תמוך ב-Blobby Streams 
 Raster & Ansicht¦רשת ותצוגה
 American Football¦פוטבול אמריקאי
 Basketball¦כדורסל
@@ -148,14 +148,14 @@ Dein Anbieter erlaubt vermutlich nur eine Verbindung gleichzeitig. Frage nach ei
 Die Verbindung ist zu langsam oder wurde abgelehnt. Ein Sender in niedrigerer Qualität hilft oft.¦החיבור איטי מדי או נדחה. ערוץ באיכות נמוכה יותר עוזר לרוב.
 Dein Gerät schafft zwei Videos gleichzeitig nicht. Wähle für beide Bilder SD-Sender.¦המכשיר שלך לא מסוגל להפעיל שני סרטונים בו-זמנית. בחר ערוצי SD בשתי התמונות.
 Probiere einen anderen Sender oder eine niedrigere Qualität.¦נסה ערוץ אחר או איכות נמוכה יותר.
-Schon ein anderes Gerät mit IPVIO Stream? Spiele die Sicherung ein: Playlists, Zugangsdaten, Verlauf, Favoriten und Einstellungen sind danach sofort da.¦כבר יש לך מכשיר אחר עם IPVIO Stream? שחזר את הגיבוי: פלייליסטים, פרטי התחברות, היסטוריה, מועדפים והגדרות יהיו שם מיד.
+Schon ein anderes Gerät mit Blobby Streams ? Spiele die Sicherung ein: Playlists, Zugangsdaten, Verlauf, Favoriten und Einstellungen sind danach sofort da.¦כבר יש לך מכשיר אחר עם Blobby Streams ? שחזר את הגיבוי: פלייליסטים, פרטי התחברות, היסטוריה, מועדפים והגדרות יהיו שם מיד.
 Sicherung von anderem Gerät einspielen¦שחזר גיבוי ממכשיר אחר
 Auf diesem Gerät gibt es keine Dateiauswahl. Spiele die Sicherung über die Handy-Seite rechts ein.¦במכשיר הזה אין בורר קבצים. שחזר את הגיבוי דרך דף הטלפון מימין.
 Sicherung mit Playlists speichern …¦שמור גיבוי עם פלייליסטים …
 Auf diesem Gerät gibt es keine Dateiauswahl. Nutze die Übertragung im WLAN.¦במכשיר הזה אין בורר קבצים. השתמש בהעברה דרך Wi-Fi.
 Gesichert werden Einstellungen, Favoriten, Verlauf, Weiterschauen und Profile. Playlists und Zugangsdaten sind nur in „Sicherung mit Playlists“ enthalten (die Datei enthält Passwörter, gib sie nicht weiter). Beim Wiederherstellen startet die App neu. Auf einem neuen Gerät geht das gleich beim Hinzufügen der ersten Playlist.¦הגדרות, מועדפים, היסטוריה, המשך צפייה ופרופילים מגובים. פלייליסטים ופרטי התחברות נמצאים רק ב“שמור גיבוי עם פלייליסטים” (הקובץ מכיל סיסמאות, אל תשתף אותו). האפליקציה מופעלת מחדש בעת השחזור. במכשיר חדש אפשר לעשות זאת כבר בעת הוספת הפלייליסט הראשון.
 Wichtig zu wissen¦טוב לדעת
-IPVIO Stream ist nur ein Abspielgerät. Die App liefert selbst keine Sender, Filme, Serien und keine Playlist. Den Link oder die Zugangsdaten bekommst du von deinem IPTV-Anbieter oder aus deiner eigenen Quelle. Wir können dir keinen Link nennen.¦IPVIO Stream הוא נגן בלבד. האפליקציה עצמה אינה מספקת ערוצים, סרטים, סדרות או פלייליסט. את הקישור או פרטי ההתחברות מקבלים מספק ה-IPTV שלך או מהמקור שלך. איננו יכולים לתת לך קישור.
+Blobby Streams  ist nur ein Abspielgerät. Die App liefert selbst keine Sender, Filme, Serien und keine Playlist. Den Link oder die Zugangsdaten bekommst du von deinem IPTV-Anbieter oder aus deiner eigenen Quelle. Wir können dir keinen Link nennen.¦Blobby Streams  הוא נגן בלבד. האפליקציה עצמה אינה מספקת ערוצים, סרטים, סדרות או פלייליסט. את הקישור או פרטי ההתחברות מקבלים מספק ה-IPTV שלך או מהמקור שלך. איננו יכולים לתת לך קישור.
 OK = groß¦OK = הגדל
 Handy und dieses Gerät müssen im selben WLAN sein. Halte die Kamera auf das Bild. Es klappt auch aus einiger Entfernung.¦הטלפון והמכשיר הזה חייבים להיות באותה רשת Wi-Fi. כוון את המצלמה אל התמונה. זה עובד גם ממרחק מסוים.
 Oder Adresse im Browser eintippen:¦או הקלד את הכתובת בדפדפן:

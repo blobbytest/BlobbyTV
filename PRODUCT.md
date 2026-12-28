@@ -16,7 +16,7 @@ On phone and tablet: the same people use the full app by touch, in portrait and 
 
 ## Product Purpose
 
-IPVIO Stream is a free, open-source (GPL-3.0) IPTV player. It plays playlists the user adds. It provides no content of its own. Success is a person who adds a playlist once and then watches daily, with the remote or by touch, without help.
+Blobby Streams  is a free, open-source (GPL-3.0) IPTV player. It plays playlists the user adds. It provides no content of its own. Success is a person who adds a playlist once and then watches daily, with the remote or by touch, without help.
 
 ## Positioning
 
@@ -40,7 +40,7 @@ Living room, TV at about 3 m, remote with D-pad and OK. Often a weak device (Fir
 
 ## Brand Commitments
 
-Name "IPVIO Stream". The redesign is done and is the standard of the app; `docs/DESIGN.md` is the binding reference for every new or changed element.
+Name "Blobby Streams ". The redesign is done and is the standard of the app; `docs/DESIGN.md` is the binding reference for every new or changed element.
 
 ## Evidence on Hand
 

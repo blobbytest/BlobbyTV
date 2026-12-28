@@ -1,6 +1,6 @@
 # Privacy
 
-IPVIO Stream is a free, open-source (GPL-3.0) IPTV player for Android TV, Google TV and Fire TV. It has no accounts of its own and no server of its own. The developer does not receive your data, and the app has no analytics or advertising.
+Blobby Streams  is a free, open-source (GPL-3.0) IPTV player for Android TV, Google TV and Fire TV. It has no accounts of its own and no server of its own. The developer does not receive your data, and the app has no analytics or advertising.
 
 ## What stays on your device
 
@@ -8,7 +8,7 @@ Playlists and their login data, favorites, watch history, settings and API keys 
 
 ## Trakt (optional)
 
-IPVIO Stream uses Trakt but is not endorsed or certified by Trakt.
+Blobby Streams  uses Trakt but is not endorsed or certified by Trakt.
 
 Connecting Trakt is optional and off until you do it in *Settings > Import & Trakt*.
 

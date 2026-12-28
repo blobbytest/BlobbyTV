@@ -23,7 +23,7 @@ import java.io.File
 import kotlin.coroutines.cancellation.CancellationException
 
 /**
- * Issue #280: a finished recording is copied to Google Drive (folder "IPVIO Stream Sync"). The recording stays on the device; it is
+ * Issue #280: a finished recording is copied to Google Drive (folder "Blobby Streams  Sync"). The recording stays on the device; it is
  * never deleted by this feature. Only on a connection that is not metered. One job per file.
  *
  * T-624: a long copy runs in the foreground with a notification, otherwise Android stops it after about 10 minutes. When the

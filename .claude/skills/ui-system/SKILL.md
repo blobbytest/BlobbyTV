@@ -1,11 +1,11 @@
 ---
 name: ui-system
-description: Keep the IPVIO Stream UI consistent with docs/DESIGN.md (colours, type, corner radius, spacing, focus, motion, components, logo). Use for any change that adds or changes something on screen (a Composable, a screen, a button, a card, a dialog, an icon), when the maintainer says "design", "UI", "look", "make over", or asks how something should look, and before reporting a UI change as done.
+description: Keep the Blobby Streams  UI consistent with docs/DESIGN.md (colours, type, corner radius, spacing, focus, motion, components, logo). Use for any change that adds or changes something on screen (a Composable, a screen, a button, a card, a dialog, an icon), when the maintainer says "design", "UI", "look", "make over", or asks how something should look, and before reporting a UI change as done.
 ---
 
 # UI system
 
-The redesign is the standard of the app (CLAUDE.md section 19). `docs/DESIGN.md` is the single source for how IPVIO Stream looks and behaves. The maintainer chose every rule there. Do not invent new looks, and do not "improve" a rule on your own.
+The redesign is the standard of the app (CLAUDE.md section 19). `docs/DESIGN.md` is the single source for how Blobby Streams  looks and behaves. The maintainer chose every rule there. Do not invent new looks, and do not "improve" a rule on your own.
 
 ## Before writing UI code
 

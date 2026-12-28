@@ -7,7 +7,7 @@ Wish: choose Google Drive as the place where recordings are saved, with a backgr
 - **The recording is still written to the device first** (the recorder copies the live stream into a seekable local file; it cannot write into Drive directly). Drive is a **copy**, not a replacement for the storage choice. The existing "Speicherort für Aufnahmen" setting stays.
 - **No automatic deletion** of the local file after an upload (the issue's open question): a deletion would turn a failed or partial upload into data loss. The user deletes by hand ("Löschen" removes only the local file). A later switch can offer deletion.
 - **Upload:** one job per file (WorkManager, only a connection that is not metered), automatic for finished recordings when the switch is on, or by hand per recording. **Failure:** a network failure is tried again twice, other failures show their reason under the switch; the local file is kept in every case.
-- **Format and name:** the file as recorded (`.ts`, content type video/mp2t), named "yyyy-MM-dd HHmm Title.ts", in the existing folder "IPVIO Stream Sync" with the properties `deviceId` and `kind=recording`. No new storage format; the local info file of a recording gets one new key `drive` (true when a copy exists).
+- **Format and name:** the file as recorded (`.ts`, content type video/mp2t), named "yyyy-MM-dd HHmm Title.ts", in the existing folder "Blobby Streams  Sync" with the properties `deviceId` and `kind=recording`. No new storage format; the local info file of a recording gets one new key `drive` (true when a copy exists).
 
 ## Changes
 - `DriveSync.kt`: `uploadFile` (resumable upload in pieces of 4 MiB), `autoRecordings` / `setAutoRecordings` (device-only flag in `ipvio_drive`, key `rec_auto`).

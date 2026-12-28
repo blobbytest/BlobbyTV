@@ -44,7 +44,7 @@ internal fun DriveTab(ctx: Context) {
     var status by remember { mutableStateOf("") }
     var busy by remember { mutableStateOf(false) }
 
-    Hint("Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „IPVIO Stream Sync“ an und sieht nur diesen Ordner, sonst nichts.")
+    Hint("Gleicht Favoriten, Verlauf und Einstellungen zwischen deinen Geräten ab. Die App legt in deinem Google Drive den Ordner „Blobby Streams  Sync“ an und sieht nur diesen Ordner, sonst nichts.")
 
     if (!DriveSync.connected) {
         DriveConnect(ctx) { status = it }

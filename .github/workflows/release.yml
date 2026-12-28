@@ -156,11 +156,11 @@ jobs:
             exit 1
           fi
 
-      - name: Create IPVIO-Stream.apk and update.json
+      - name: Create BlobbyTV.apk and update.json
         run: |
-          cp app/build/outputs/apk/release/app-release.apk IPVIO-Stream.apk
-          SHA=$(sha256sum IPVIO-Stream.apk | cut -d' ' -f1)
-          printf '{\n  "versionCode": %s,\n  "versionName": "%s",\n  "apk": "IPVIO-Stream.apk",\n  "sha256": "%s",\n  "minSupportedCode": 0,\n  "mandatory": false\n}\n' \
+          cp app/build/outputs/apk/release/app-release.apk BlobbyTV.apk
+          SHA=$(sha256sum BlobbyTV.apk | cut -d' ' -f1)
+          printf '{\n  "versionCode": %s,\n  "versionName": "%s",\n  "apk": "BlobbyTV.apk",\n  "sha256": "%s",\n  "minSupportedCode": 0,\n  "mandatory": false\n}\n' \
             "${{ steps.version.outputs.code }}" "${{ steps.version.outputs.name }}" "$SHA" > update.json
           # Update dialog text: the first four highlight lines of the release notes, max 300 characters (Round17Logic.kt)
           NOTES_FILE="docs/release-notes/v${{ steps.version.outputs.name }}.md"
@@ -170,19 +170,19 @@ jobs:
           fi
           cat update.json
 
-      # Build provenance (issue #68): a signed statement that IPVIO-Stream.apk was built by this workflow from this commit.
-      # Check it with: gh attestation verify IPVIO-Stream.apk --repo Emrodev/IPVIO-Stream
+      # Build provenance (issue #68): a signed statement that BlobbyTV.apk was built by this workflow from this commit.
+      # Check it with: gh attestation verify BlobbyTV.apk --repo Emrodev/IPVIO-Stream
       - name: Attest build provenance
         uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
-          subject-path: IPVIO-Stream.apk
+          subject-path: BlobbyTV.apk
 
       # Release text: docs/release-notes/v<versionName>.md if it exists (CLAUDE.md section 18), otherwise GitHub's PR list
       - name: Publish GitHub release
         run: |
           NOTES_FILE="docs/release-notes/v${{ steps.version.outputs.name }}.md"
           if [ -f "$NOTES_FILE" ]; then NOTES_ARGS=(--notes-file "$NOTES_FILE"); else NOTES_ARGS=(--generate-notes); fi
-          gh release create "v${{ steps.version.outputs.name }}" IPVIO-Stream.apk update.json \
+          gh release create "v${{ steps.version.outputs.name }}" BlobbyTV.apk update.json \
             --target "$GITHUB_SHA" \
-            --title "IPVIO Stream ${{ steps.version.outputs.name }}" \
+            --title "Blobby Streams  ${{ steps.version.outputs.name }}" \
             "${NOTES_ARGS[@]}"

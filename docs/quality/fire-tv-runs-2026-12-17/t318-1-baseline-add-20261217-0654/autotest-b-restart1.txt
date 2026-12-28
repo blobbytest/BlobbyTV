@@ -1,4 +1,4 @@
-IPVIO Stream automatic device test, phase b
+Blobby Streams  automatic device test, phase b
 RESULT: PASS (3 checks)
   ok    restart: list shown — 295903 titles after 14 s
   ok    restart: no new download

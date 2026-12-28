@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""End-to-end test of IPVIO Stream on an Android TV emulator or a TV, against the mock provider.
+"""End-to-end test of Blobby Streams  on an Android TV emulator or a TV, against the mock provider.
 
 It installs the debug build, adds the mock playlist through the app's phone page (as a user does), then drives the app
 with the remote's keys and checks what is on screen, what plays and what the provider was asked. Needs python3, adb and

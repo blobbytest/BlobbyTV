@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in IPVIO Stream does not work the way it should.
+description: Something in Blobby Streams  does not work the way it should.
 labels: [bug]
 body:
   - type: markdown
@@ -16,7 +16,7 @@ body:
     id: version
     attributes:
       label: App version
-      description: "In the app: Settings > About IPVIO Stream."
+      description: "In the app: Settings > About Blobby Streams ."
       placeholder: e.g. 1.5.8
     validations:
       required: true

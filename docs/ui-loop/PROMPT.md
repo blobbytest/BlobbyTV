@@ -1,4 +1,4 @@
-You are working on the IPVIO Stream redesign on branch ui/loop-redesign-r1-7. Read CLAUDE.md and docs/DESIGN.md first.
+You are working on the Blobby Streams  redesign on branch ui/loop-redesign-r1-7. Read CLAUDE.md and docs/DESIGN.md first.
 
 Rules:
 - Work only on the item given below. Keep unrelated code untouched.

@@ -44,10 +44,10 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
     // Last entered playlist that has not finished loading (crash, power loss, abort): prefill
     val pend = remember { PlaylistStore.pending(ctx) }
     val pendX = remember { pend?.let { LoadLogic.xtreamParts(it.url) } }
-    var xtream by remember { mutableStateOf(pendX != null) }
+    var xtream by remember { mutableStateOf(true) }
     // Round 20: Stalker portal (portal address + MAC address)
     val pendS = remember { pend?.url?.let { StalkerLogic.parse(it) } }
-    var stalker by remember { mutableStateOf(pendS != null) }
+    var stalker by remember { mutableStateOf(false) }
     var portal by remember { mutableStateOf(pendS?.portal ?: "") }
     var mac by remember { mutableStateOf(pendS?.mac ?: "00:1A:79:") }
     // Optional: some providers also want serial number and device IDs (as in TiviMate / STB Emu)
@@ -55,7 +55,9 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
     var devId by remember { mutableStateOf(pendS?.id1 ?: "") }
     var devId2 by remember { mutableStateOf(pendS?.id2 ?: "") }
     var url by remember { mutableStateOf(if (pend != null && pendX == null && pendS == null) pend.url else "") }
-    var host by remember { mutableStateOf(pendX?.first ?: "") }
+    var host by remember {
+        mutableStateOf(BrandConfig.XTREAM_SERVER)
+    }
     var user by remember { mutableStateOf(pendX?.second ?: "") }
     var pass by remember { mutableStateOf(pendX?.third ?: "") }
     var showPass by remember { mutableStateOf(false) }
@@ -64,8 +66,10 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
     // (its fields are filled in).
     val sc = currentSizeClass()
     val tv = sc == SizeClass.TV
-    var step by remember { mutableStateOf(AddPlaylistStepLogic.start(pend != null, restore)) }
-    // T-140 (TV): a device without a file picker opens a help window with the phone address instead of an error text.
+    var step by remember {
+        mutableStateOf(if (restore) AddStep.RESTORE else AddStep.MANUAL)
+    }
+    // T-140 (TV): a device without file picker opens a help window with the phone address instead of an error text.
     // null = closed, otherwise the kind of file the phone should send
     var phoneHelp by remember { mutableStateOf<PhoneHelp?>(null) }
     // T-395: a load that starts (the login came from the phone) ends the big QR window; it lay over the result or the error afterwards
@@ -80,7 +84,7 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
         onDone(firstPlaylist)
     }
     // Backup servers (optional): after an interrupted entry, restore the ones already saved
-    val backups = remember { backupList(pend?.url?.let { PlaylistStore.backups(ctx, it) } ?: emptyList()) }
+    val backups = remember { backupList(emptyList()) }
     val startBackups = remember { backups.toList() }   // S16-13: what the form began with
     // Send from the phone: local mini server as long as this screen is open
     val ip = remember { PhoneImport.localIp() }
@@ -131,7 +135,7 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
             val u = (if (inp.isXtream) PlaylistStore.xtreamUrl(inp.host, inp.user, inp.pass) else inp.url)?.let { PlaylistLogic.normalizeUrl(it) }
             if (u != null && tv && AppSettings.chooseContent && ContentChoiceStore.get(ctx, u) == null) PhoneHandover.shared.start(u) else null
         }
-        serving = receiver.start()
+        serving = false
         onDispose { receiver.stop(); PhoneHandover.shared.clear() }
     }
     val canCancel = PlaylistStore.lists.isNotEmpty() || PlaylistStore.channels.isNotEmpty()
@@ -209,7 +213,14 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
     var stbModel by remember { mutableStateOf(startModel) }
     if (PlaylistStore.loading) { PlaylistLoadingOverlay(); return }
 
-    fun address(): String? = if (stalker) StalkerLogic.source(portal, mac, sn, devId, devId2, stbModel)?.encode() else if (xtream) PlaylistStore.xtreamUrl(host, user, pass) else url
+
+    fun address(): String? =
+        PlaylistStore.xtreamUrl(
+            BrandConfig.XTREAM_SERVER,
+            user,
+            pass
+        )
+
 
     // Same start for "Add" and "Choose languages"; the second one asks for the languages first (#73, 19 Nov feedback)
     fun startLoad(chooseLanguages: Boolean, reset: Boolean = false) {
@@ -282,18 +293,18 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
             Row(Modifier.fillMaxHeight().widthIn(max = if (card) 1400.dp else 820.dp), horizontalArrangement = Arrangement.spacedBy(36.dp)) {
                 Column(
                     // Padding in the scroll area: the focused button is enlarged and must not be cut off
-                    Modifier.weight(1.3f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(12.dp),
+                    Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(12.dp),
                     verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
                     when (step) {
                         AddStep.WAYS -> {
-                            SetupTitle("Playlist hinzufügen", big = true)
+                            SetupTitle("Welcome to Blobby Streams", big = true)
                             // Many new users ask which link to enter: say at once what is needed and that the app brings no content of its own
                             Text(WHAT_YOU_NEED, color = Tok.TextMid, fontSize = DS.TextBody, lineHeight = 23.sp)
                             help?.let { ProblemBox(error, it.copy(acts = emptyList())) {} }
                             AddWaysButtons(
                                 canCancel, hubFocus,
-                                onPhone = if (card && phoneAddress != null) ({ phoneHelp = PhoneHelp.LOGIN }) else null,
+                                onPhone = null,
                                 onAdd = { park.park(); PlaylistStore.error = null; step = AddStep.MANUAL },
                                 onRestore = { park.park(); PlaylistStore.error = null; step = AddStep.RESTORE },
                                 onCancel = { PlaylistStore.clearPending(ctx); onDone(false) },
@@ -302,7 +313,7 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
                         }
                         // T-376c: step "Restore backup": Google Drive, Wi-Fi, file
                         AddStep.RESTORE -> {
-                            SetupTitle("Sicherung wiederherstellen")
+                            SetupTitle("Let's get Blobby")
                             help?.let { ProblemBox(error, it.copy(acts = emptyList())) {} }
                             RestoreStep(ctx, phoneAddress, receiver.code, restoreFocus, onPickFile = { launchBackupPicker() },
                                 onBack = { park.park(); PlaylistStore.error = null; step = AddStep.WAYS })
@@ -320,34 +331,39 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
                                     }
                                 }
                             }
-                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                ModeTab("M3U-Link", !xtream && !stalker, Modifier.weight(1f).focusRequester(manualFocus)) { xtream = false; stalker = false }
-                                ModeTab("Xtream-Login", xtream && !stalker, Modifier.weight(1f)) { xtream = true; stalker = false }
-                                ModeTab("Stalker-Portal", stalker, Modifier.weight(1f)) { stalker = true; xtream = false }
-                            }
-                            Text(if (stalker) MODE_STALKER else if (xtream) MODE_XTREAM else MODE_M3U, color = Tok.TextMid, fontSize = DS.TextHint, lineHeight = 21.sp)
-                            val field = Modifier.focusRequester(fieldFocus)
-                            if (stalker) {
-                                Field(portal, { portal = it }, "Portal-Adresse (z. B. http://portal.tld:8080/c/)", inner = field, height = FieldH)
-                                Field(mac, { mac = it }, "MAC-Adresse", height = FieldH)
-                            } else if (!xtream) {
-                                Field(url, { url = it }, "http://…/playlist.m3u", inner = field, height = FieldH)
-                                FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                                    FocusButton("Aus Zwischenablage einfügen", compact = true) {
-                                        val cm = ctx.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-                                        cm.primaryClip?.getItemAt(0)?.text?.let { url = it.toString().trim() }
-                                    }
-                                    // Round 20: M3U file from the device (USB stick, Downloads …); without a file picker the phone page takes over
-                                    FocusButton("Datei vom Gerät", compact = true) {
-                                        try { pickFile.launch(arrayOf("*/*")) } catch (e: Exception) { needPhone(PhoneHelp.PLAYLIST) }
+
+                            Text(
+                                "Enter your Blobby Streams username and password to continue.",
+                                color = Tok.TextMid,
+                                fontSize = DS.TextHint,
+                                lineHeight = 21.sp
+                            )
+
+                            Field(
+                                user,
+                                { user = it },
+                                "Benutzername",
+                                inner = Modifier
+                                    .focusRequester(manualFocus)
+                                    .focusRequester(fieldFocus),
+                                height = FieldH
+                            )
+
+                            Field(
+                                pass,
+                                { pass = it },
+                                "Passwort",
+                                password = !showPass,
+                                height = FieldH,
+                                trailing = {
+                                    EyeToggle(showPass) {
+                                        showPass = !showPass
                                     }
                                 }
-                            } else {
-                                Field(host, { host = it }, "Server (z. B. http://server.tld:8080)", inner = field, height = FieldH)
-                                Field(user, { user = it }, "Benutzername", height = FieldH)
-                                // The eye inside the field shows or hides the password
-                                Field(pass, { pass = it }, "Passwort", password = !showPass, height = FieldH, trailing = { EyeToggle(showPass) { showPass = !showPass } })
-                            }
+                            )
+
+
+
                             // T-371 (#440), T-392: which content types the playlist keeps; in sight, not behind "Advanced" (all on = nothing stored)
                             Text("Was möchtest du sehen?", color = Tok.TextHi, fontSize = DS.TextBody, fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(top = 4.dp))
                             FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -374,16 +390,21 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
                                         Text(CUSTOM_UA_HINT, color = Tok.TextMid, fontSize = DS.TextHint, lineHeight = 21.sp)
                                     }
                                 }
-                                if (xtream && !stalker) {
-                                    BackupFields(backups)
-                                    ListButton("+ Backup-Server", Modifier.fillMaxWidth(), chevron = false) { backups.add("") }
-                                    Text(BACKUP_HINT, color = Tok.TextMid, fontSize = DS.TextHint, lineHeight = 21.sp)
-                                }
+
                             }
                             // The main action stands alone and in the accent colour; the others sit below it, side by side
                             KeyGroup { group ->
                                 Column(group, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                                    ListButton("Hinzufügen", Modifier.fillMaxWidth(), primary = true, center = true) { startLoad(false) }
+
+                                    ListButton(
+                                        "Sign in",
+                                        Modifier.fillMaxWidth(),
+                                        primary = true,
+                                        center = true
+                                    ) {
+                                        startLoad(false)
+                                    }
+
                                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                                         // The button says what a press does: open the expert fields, or go back to the simple ones
                                         ListButton(if (advanced) "Einfach" else "Erweitert", Modifier.weight(1f), center = true) { advanced = !advanced }
@@ -394,7 +415,7 @@ fun AddPlaylistScreen(restore: Boolean = false, onDone: (firstPlaylistLoaded: Bo
                         }
                     }
                 }
-                if (card) PhoneCard(Modifier.weight(0.85f).padding(vertical = 12.dp), phoneAddress, receiver.code)
+
             }
         }
         phoneHelp?.let { kind ->
@@ -412,7 +433,10 @@ private fun isNew(url: String): Boolean = PlaylistLogic.normalizeUrl(url).let { 
 
 private val FieldH: androidx.compose.ui.unit.Dp @Composable get() = touchHeight(54.dp)
 
-private const val WHAT_YOU_NEED = "Du brauchst einen Link oder Zugangsdaten von deinem IPTV-Anbieter. IPVIO ist nur das Abspielgerät und bringt keine Sender, Filme oder Links mit."
+
+private const val WHAT_YOU_NEED =
+    "Welcome to the official Blobby Streams Player. Sign in using your Username and Password. For assistance please reach out at hello@blobbystreams.com"
+
 private const val MODE_M3U = "Eine einzelne Adresse. Oft steht am Ende .m3u oder in der Mitte get.php."
 private const val MODE_XTREAM = "Drei Angaben: Server, Benutzername und Passwort."
 private const val MODE_STALKER = "Eine Portal-Adresse und eine MAC-Adresse, die mit 00:1A:79 beginnt."

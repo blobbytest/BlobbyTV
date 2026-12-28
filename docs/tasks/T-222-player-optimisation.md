@@ -399,7 +399,7 @@ Phase 1: done (B-220 to B-223; the live chip scope F2 got its own entry B-223). 
 Prompt for the phase 3 session (started automatically by the phase 1 and 2 session; it can also be started by hand with this text, on the branch `claude/player-optimisation`, Opus, effort "high"):
 
 ````text
-You are working on the IPVIO Stream repository (Android TV player app, Kotlin, Jetpack Compose without material3, Media3/ExoPlayer). Repository: Emrodev/IPVIO-Stream. You run on Opus with effort "high"; do not start any further session.
+You are working on the Blobby Streams  repository (Android TV player app, Kotlin, Jetpack Compose without material3, Media3/ExoPlayer). Repository: Emrodev/IPVIO-Stream. You run on Opus with effort "high"; do not start any further session.
 
 Mission: implement phase 3 of the player optimisation without asking questions: split PlayerScreen.kt into smaller files as a pure move refactoring. Phases 1 and 2 are done on the branch claude/player-optimisation (pull request: https://github.com/Emrodev/IPVIO-Stream/pull/311). The task file with the analysis and the split plan is docs/tasks/T-222-player-optimisation.md. The maintainer has approved this phase in advance, including the protected file PlayerScreen.kt. Decide open points yourself under this rule: when unsure, leave the code where it is and record why in the task file. Do not stop to ask.
 

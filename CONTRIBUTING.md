@@ -1,4 +1,4 @@
-# Contributing to IPVIO Stream
+# Contributing to Blobby Streams 
 
 Everything in the repository is in English: code, comments, commit messages, pull request and issue text. The full working rules are in [CLAUDE.md](CLAUDE.md); this page is the short version.
 

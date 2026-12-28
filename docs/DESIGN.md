@@ -1,4 +1,4 @@
-# IPVIO Stream design rules
+# Blobby Streams  design rules
 
 **Status: binding. The redesign is the standard of the app** (maintainer decision, December 2026). These rules apply to **every new and every changed element** on screen, on TV, phone and tablet. A new element has to fit them. If it cannot, do not deviate: ask the maintainer first (section 8).
 

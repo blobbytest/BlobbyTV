@@ -7,7 +7,7 @@ package com.ipvio.stream
  */
 object LookDefaultsLogic {
     /** Index of "Tiefblau" (#070B14) in `Look.BGS`. */
-    const val NEW_DEFAULT_BG = 4
+    const val NEW_DEFAULT_BG = 15
     /** Index of "IPVIO Navy", the default before T-126. */
     const val LEGACY_BG = 0
 

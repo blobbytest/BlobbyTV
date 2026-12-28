@@ -4,7 +4,7 @@
 The maintainer asked for decisions (10 Dec 2026). The issue lists open questions: interval, Wi-Fi rule, failure handling. No comments on the issue.
 
 ## What exists
-- Manual backup to Drive (`DriveUi.kt` button, `Backup.exportSync`, `DriveSync.upload`, one file per device in the folder "IPVIO Stream Sync", scope `drive.file`, `docs/GOOGLE_DRIVE.md`) and a live sync of favourites and history (`LiveSync`, separate switch).
+- Manual backup to Drive (`DriveUi.kt` button, `Backup.exportSync`, `DriveSync.upload`, one file per device in the folder "Blobby Streams  Sync", scope `drive.file`, `docs/GOOGLE_DRIVE.md`) and a live sync of favourites and history (`LiveSync`, separate switch).
 - WorkManager is already used (`Updater.kt`, hourly playlist refresh).
 
 ## Decisions
