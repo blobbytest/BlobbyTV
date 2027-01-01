@@ -1,11 +1,8 @@
 name: Release
 
-# Runs when dev is merged into main. The release is published only if all tests pass.
-# See CLAUDE.md section 16 and docs/RELEASE.md.
+# Publish Blobby Streams updates manually.
 
 on:
-  push:
-    branches: [ blobby-release ]
   workflow_dispatch:
 
 permissions:
