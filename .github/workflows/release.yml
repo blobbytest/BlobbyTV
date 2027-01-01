@@ -39,6 +39,7 @@ jobs:
           if-no-files-found: ignore
 
   release:
+    if: github.ref == 'refs/heads/blobby-release'
     needs: test
     runs-on: ubuntu-latest
     permissions:
